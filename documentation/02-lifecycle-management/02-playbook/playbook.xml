@@ -13,7 +13,7 @@
     <biblioid class="pubsnumber">ββ</biblioid>
     <title>Lifecycle management playbook</title>
     <pubdate></pubdate>
-    <date role="modified">2026-10-04</date>
+    <date role="modified">2026-10-07</date>
     <releaseinfo>Éclosion 0.1.0</releaseinfo>
     <edition>0.1</edition>
     <authorgroup>
@@ -29,7 +29,7 @@
     </legalnotice>
     <revhistory>
       <revision>
-        <revnumber>Draft 0.1 — Story 1</revnumber>
+        <revnumber>Draft 0.1 — Product Story 1</revnumber>
         <date role="pubdate"></date>
         <xi:include href="../../07-contributions/01-people/joas/author.gen.xml"/>
         <revdescription>

@@ -12,7 +12,7 @@
   <info>
     <title>Quality plan</title>
     <pubdate></pubdate>
-    <date role="modified">2026-07-16</date>
+    <date role="modified">2026-10-07</date>
     <authorgroup>
       <author>
         <personname><!-- TODO: Author 1 --></personname>
@@ -23,13 +23,13 @@
     </authorgroup>
     <revhistory>
       <revision>
-        <revnumber>Draft 0.1 — Story 1</revnumber>
+        <revnumber>Draft 0.1 — Product Story 1</revnumber>
         <date role="pubdate"></date>
         <xi:include href="../../07-contributions/01-people/joas/author.gen.xml"/>
         <revdescription>
           <simpara>Agents:</simpara>
           <itemizedlist>
-            <listitem><simpara>Claude Code: Sonnet 5</simpara></listitem>
+            <listitem><simpara>Claude Code: Sonnet 5.5</simpara></listitem>
             <listitem><simpara>Codex: GPT-5.6 Sol</simpara></listitem>
           </itemizedlist>
           <simpara>Added:</simpara>

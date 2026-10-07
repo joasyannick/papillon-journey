@@ -12,13 +12,13 @@
   <info>
     <title>Change Control</title>
     <pubdate></pubdate>
-    <date role="modified">2026-10-03</date>
+    <date role="modified">2026-10-07</date>
     <authorgroup>
       <xi:include href="../../../07-contributions/01-people/joas/author.gen.xml"/>
     </authorgroup>
     <revhistory>
       <revision>
-        <revnumber>Draft 0.1 — Story 1</revnumber>
+        <revnumber>Draft 0.1 — Product Story 1</revnumber>
         <date role="pubdate"></date>
         <xi:include href="../../../07-contributions/01-people/joas/author.gen.xml"/>
         <revdescription>
@@ -121,10 +121,14 @@
       <simpara><!-- TODO: add a Japanese epigraph with attribution and bibliography entry --></simpara>
     </epigraph>
     <simpara>
-      Every file carries a changelog in a trailing XML comment.
+      Every project-authored file carries a changelog, unless its format already provides one, as <code>revhistory</code> does in DocBook documents.
+      The changelog sits in a trailing comment: <code>&lt;!-- --&gt;</code> for XML and XSL files, <code>/* */</code> for CSS files, and <code>#</code> for files using line comments, such as TOML files and <filename>.gitignore</filename>.
+    </simpara>
+    <simpara>
+      Entries follow Keep a Changelog, with a story label such as <code>Product Story 1</code> in place of a release version.
       Each entry covers one story and follows this structure:
     </simpara>
-    <programlisting><![CDATA[## <narrative-type> <narrative-id> — <date>
+    <programlisting><![CDATA[## <Team> <Storytelling> <narrative-id> — <date>
 
 ### Authors
 
@@ -132,7 +136,7 @@
 
 ### Agents
 
-- Claude Code: Sonnet 4.6
+- Claude Code: Sonnet 5.5
 - Codex: GPT-5.6 Sol, GPT-6 Astra
 
 ### Added
@@ -141,6 +145,7 @@
     <simpara>
       <code>### Authors</code> lists the people who worked on the entry.
       <code>### Agents</code> immediately follows and lists any AI agents that contributed — name and version are sufficient.
+      Taken together, the authors across all entries must be exactly the SPDX copyright holders of the file.
       Authorship implies responsibility: an author can be contacted and held accountable for what they have written.
       AI agents cannot bear that responsibility, which is why they are recorded separately and omitted from commit messages.
       Omit <code>### Agents</code> entirely when no agent contributed.

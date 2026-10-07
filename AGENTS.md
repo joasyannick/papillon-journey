@@ -18,7 +18,7 @@ starting any task.
 
 ## Current work
 
-Story 1: Product Vision (branch `product/story/1-product-vision`)
+Product Story 1: Product Vision (branch `product/story/1-product-vision`)
 
 Outstanding TODOs:
 - Lifecycle documentation

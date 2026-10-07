@@ -12,13 +12,13 @@
   <info>
     <title>Documentation</title>
     <pubdate></pubdate>
-    <date role="modified">2026-10-03</date>
+    <date role="modified">2026-10-07</date>
     <authorgroup>
       <xi:include href="../../../07-contributions/01-people/joas/author.gen.xml"/>
     </authorgroup>
     <revhistory>
       <revision>
-        <revnumber>Draft 0.1 — Story 1</revnumber>
+        <revnumber>Draft 0.1 — Product Story 1</revnumber>
         <date role="pubdate"></date>
         <xi:include href="../../../07-contributions/01-people/joas/author.gen.xml"/>
         <revdescription>
@@ -201,31 +201,5 @@
       Generated files use <literal>.gen</literal> immediately before the filename extension and remain beside their source file.
       Each generated file must identify its source and generator, state that it must not be edited directly, and omit a manually maintained changelog.
     </simpara>
-  </section>
-  <section>
-    <title>Changelogs</title>
-    <epigraph xml:lang="ja">
-      <simpara><!-- TODO: add a Japanese epigraph with attribution and bibliography entry --></simpara>
-    </epigraph>
-    <simpara>
-      Project-authored files without a built-in changelog mechanism (such as <code>revhistory</code>) carry a footer changelog in Keep a Changelog format, using Story numbers instead of release versions.
-      The union of authors across all changelog entries must equal the SPDX copyright holders of the file.
-    </simpara>
-    <simpara>
-      Use <code>&lt;!-- --&gt;</code> for XML and XSL files, <code>/* */</code> for CSS files, and <code>#</code> for files using line comments such as TOML and <filename>.gitignore</filename>:
-    </simpara>
-    <programlisting language="xml"><![CDATA[<!--
-  # Changelog
-
-  ## Story N — YYYY-MM-DD
-
-  ### Authors
-
-  - Author Name
-
-  ### Added
-
-  - ...
--->]]></programlisting>
   </section>
 </chapter>

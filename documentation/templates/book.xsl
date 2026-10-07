@@ -16,7 +16,7 @@
 <!--
   # Changelog
 
-  ## Story 1 — 2026-07-16
+  ## Product Story 1 — 2026-10-07
 
   ### Authors
 
@@ -24,7 +24,7 @@
 
   ### Agents
 
-  - Claude Code: Sonnet 4.6
+  - Claude Code: Sonnet 5.5
   - Codex: GPT-5.6 Sol
 
   ### Added

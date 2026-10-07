@@ -61,6 +61,9 @@
       <xsl:element name="title" namespace="http://docbook.org/ns/docbook">Introduction</xsl:element>
       <xsl:element name="simpara" namespace="http://docbook.org/ns/docbook">
         <xsl:text>This document records </xsl:text>
+        <xsl:variable name="team" select="string($narrative/narratives:responsible-team)"/>
+        <xsl:value-of select="concat(upper-case(substring($team, 1, 1)), substring($team, 2))"/>
+        <xsl:text> </xsl:text>
         <xsl:value-of select="concat(upper-case(substring(local-name($narrative), 1, 1)), substring(local-name($narrative), 2))"/>
         <xsl:text> </xsl:text>
         <xsl:value-of select="$narrative/@id"/>
@@ -126,7 +129,7 @@
 <!--
   # Changelog
 
-  ## Story 1 — 2026-07-16
+  ## Product Story 1 — 2026-10-07
 
   ### Authors
 
@@ -134,7 +137,7 @@
 
   ### Agents
 
-  - Claude Code: Sonnet 5
+  - Claude Code: Sonnet 5.5
   - Codex: GPT-5.6 Sol
 
   ### Added

@@ -39,7 +39,7 @@
       <xi:include href="../../../07-contributions/01-people/author/author.gen.xml"/>
       <doc:revhistory>
         <doc:revision>
-          <doc:revnumber>Draft 0.1 — Story 1</doc:revnumber>
+          <doc:revnumber>Draft 0.1 — Product Story 1</doc:revnumber>
           <doc:date role="pubdate"></doc:date>
           <!-- TODO: replace with the author's contributor file -->
           <xi:include href="../../../07-contributions/01-people/author/author.gen.xml"/>
@@ -100,7 +100,7 @@
 <!--
   # Changelog
 
-  ## Story 1 — 2026-10-03
+  ## Product Story 1 — 2026-10-07
 
   ### Authors
 

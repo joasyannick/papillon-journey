@@ -8,7 +8,7 @@
    <info>
       <biblioid class="pubsnumber">ϛε1</biblioid>
       <title>Product vision</title>
-      <date role="modified">2026-10-03</date>
+      <date role="modified">2026-10-07</date>
       <pubdate/>
       <releaseinfo>Éclosion 0.1.0</releaseinfo>
       <edition>0.1</edition>
@@ -18,7 +18,7 @@
                   href="../../../07-contributions/01-people/joas/author.gen.xml"/>
       <revhistory>
          <revision>
-            <revnumber>Draft 0.1 — Story 1</revnumber>
+            <revnumber>Draft 0.1 — Product Story 1</revnumber>
             <date role="pubdate"/>
             <xi:include xmlns="http://chrysalide-learning.coop/ns/narratives"
                         xmlns:doc="http://docbook.org/ns/docbook"
@@ -37,7 +37,7 @@
                <simpara>Added:</simpara>
                <itemizedlist>
                   <listitem>
-                     <simpara>Authored Story 1.</simpara>
+                     <simpara>Authored Product Story 1.</simpara>
                   </listitem>
                </itemizedlist>
             </revdescription>
@@ -46,7 +46,7 @@
    </info>
    <section>
       <title>Introduction</title>
-      <simpara>This document records Story 1 within the controlled change system of <productname>Papillon Journey</productname>.</simpara>
+      <simpara>This document records Product Story 1 within the controlled change system of <productname>Papillon Journey</productname>.</simpara>
       <simpara>The story defines the motivation, narrative context, ownership, and lifecycle placement of this work item, and provides traceability within the project's documentation structure.</simpara>
    </section>
    <section>
