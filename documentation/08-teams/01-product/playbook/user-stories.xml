@@ -11,15 +11,13 @@
     xmlns:xi="http://www.w3.org/2001/XInclude">
   <info>
     <title>Bringing stories to user stories</title>
-    <pubdate></pubdate>
-    <date role="modified">2026-10-07</date>
     <authorgroup>
       <xi:include href="../../../07-contributions/01-people/joas/author.gen.xml"/>
     </authorgroup>
     <revhistory>
       <revision>
         <revnumber>Draft 0.1 — Product Story 1</revnumber>
-        <date role="pubdate"></date>
+        <date>2026-12-24</date>
         <xi:include href="../../../07-contributions/01-people/joas/author.gen.xml"/>
         <revdescription>
           <simpara>Agents:</simpara>
@@ -40,16 +38,16 @@
   </epigraph>
   <note role="guidance">
     <title>Guiding references</title>
-    <bibliolist>
-      <bibliomixed role="expanded"><biblioref linkend="cohn-2004"/></bibliomixed>
-      <bibliomixed role="expanded"><biblioref linkend="mckee-1997"/></bibliomixed>
-      <bibliomixed role="expanded"><biblioref linkend="osterwalder-et-al-2014"/></bibliomixed>
+    <bibliolist role="expanded">
+      <bibliomixed><biblioref linkend="cohn-2004"/></bibliomixed>
+      <bibliomixed><biblioref linkend="mckee-1997"/></bibliomixed>
+      <bibliomixed><biblioref linkend="osterwalder-et-al-2014"/></bibliomixed>
     </bibliolist>
   </note>
   <note role="stories">
     <title>Model stories</title>
-    <bibliolist>
-      <bibliomixed role="expanded"><biblioref linkend="story-1-product-vision"/></bibliomixed>
+    <bibliolist role="expanded">
+      <bibliomixed><biblioref linkend="ςε1"/></bibliomixed>
     </bibliolist>
   </note>
   <simpara>
@@ -57,7 +55,7 @@
   </simpara>
   <blockquote>
     <simpara>
-      I, as a prospective contributor, want a vision document so that I can decide whether to join Papillon Journey.
+      As a prospective contributor, I want a vision document so that I can decide whether to join Papillon Journey.
     </simpara>
   </blockquote>
   <simpara>
@@ -68,7 +66,7 @@
     It captures the user’s need, but where is the story?
   </simpara>
   <simpara>
-    User stories emerged to humanise requirements, moving away from dry specs like:
+    User stories emerged to humanise requirements, moving away from dry, impersonal statements like:
   </simpara>
   <blockquote>
     <simpara>
@@ -76,7 +74,7 @@
     </simpara>
   </blockquote>
   <simpara>
-    This <quote>I, as a (role), want (function) so that (business value)</quote> template <citation>Cohn 2004</citation> was a leap forward, but it still falls short of true storytelling.
+    This <quote>As a (role), I want (feature) so that (gains)</quote> template <citation><biblioref linkend="cohn-2004"/></citation> was a leap forward, but it still falls short of true storytelling.
   </simpara>
   <section>
     <title>Stories are about change</title>
@@ -84,10 +82,10 @@
       <simpara><!-- TODO: add a Japanese epigraph with attribution and bibliography entry --></simpara>
     </epigraph>
     <simpara>
-      According to Robert McKee’s bestseller <citetitle pubwork="book">Story</citetitle> <citation>McKee 1997</citation>, a story narrates a meaningful change in the life of a character — a change triggered by conflicts and experienced as a shift in value.
+      According to Robert McKee’s bestseller <citetitle pubwork="book">Story</citetitle> <citation><biblioref linkend="mckee-1997"/></citation>, a story narrates a meaningful change in the life of a character — a change triggered by conflicts and experienced as a shift in value.
     </simpara>
     <simpara>
-      To ground storytelling in software engineering, we can draw from Strategyzer’s Value Proposition Canvas <citation>Osterwalder et al. 2014</citation>, where conflicts are the user’s pains, and the shift in value comes when features relieve those pains and unlock gains.
+      To ground storytelling in software engineering, we can draw from Strategyzer’s Value Proposition Canvas <citation><biblioref linkend="osterwalder-et-al-2014"/></citation>, where conflicts are the user’s pains, and the shift in value happens when features relieve those pains and unlock gains.
     </simpara>
     <simpara>
       Stories follow a universal arc: context (the user’s job), conflict (their pains), confrontation (their efforts to overcome them, supported by what teams deliver), and resolution (their gains).
@@ -97,23 +95,23 @@
     </simpara>
     <blockquote>
       <simpara>
-        As a (role) trying to (job), but facing (pains), I want (feature), so that (gains).
+        As a (role) doing (job), but facing (pains), I want (feature), so that (gains).
       </simpara>
     </blockquote>
     <simpara>
-      We put it to work in <citation>ϛε1</citation>:
+      This structure was put to work in <citation><biblioref linkend="ςε1"/></citation>:
     </simpara>
     <blockquote>
       <simpara>
-        As a prospective contributor evaluating whether to invest time in <productname>Papillon Journey</productname>, I prefer not having to guess the project’s purpose, goals, value propositions, and action plan by trawling through GitHub issues or discussions — as is often the case in open source.
-        Instead, I want these elements articulated in a concise 2–4-page vision document, so that I can quickly decide whether the project aligns with my interests, contribute effectively, and share my enthusiasm for it.
+        As a <phrase role="role">prospective contributor</phrase> <phrase role="job">evaluating whether to invest time in <productname>Papillon Journey</productname></phrase>, I prefer not having to <phrase role="pain">guess the project’s purpose, goals, value propositions, and action plan</phrase> by <phrase role="pain">trawling through GitHub issues or discussions</phrase> — as is often the case in open source.
+        Instead, I want <phrase role="feature">these elements articulated in a concise 2–4-page vision document</phrase>, so that I can <phrase role="gain">quickly decide whether the project aligns with my interests</phrase>, <phrase role="gain">contribute effectively</phrase>, and <phrase role="gain">share my enthusiasm for it</phrase>.
       </simpara>
     </blockquote>
     <simpara>
       Now we are talking.
     </simpara>
     <simpara>
-      This template does not just align with the essence of storytelling — transforming a negative into a positive — it also feeds directly into the Value Proposition Canvas.
+      By transforming a negative into a positive, this new template does not just align with the essence of storytelling; it also feeds directly into your Value Proposition Canvas.
       Win–win.
       That said, giving the <quote>I</quote> in the user story a backstory would engage teams even more.
     </simpara>
@@ -125,7 +123,7 @@
     </epigraph>
     <simpara>
       Meet Joséphine, our prospective contributor considering whether to join Papillon Journey.
-      Imagine bringing her user story to life with a personal narrative <citation>ϛε1</citation>:
+      Imagine bringing her user story to life with a personal narrative <citation><biblioref linkend="ςε1"/></citation>:
     </simpara>
     <blockquote>
       <simpara>
@@ -163,18 +161,17 @@
       </simpara>
     </blockquote>
     <simpara>
-      Does this not make you want to write that vision document?
-      This narrative does not just humanise the user story: it inspires teams to deliver solutions that truly matter.
+      Doesn’t this make you want to write that vision document?
+      This narrative does not just flesh out the user story: it inspires teams to deliver solutions that truly matter.
     </simpara>
   </section>
   <section>
-    <title>Does your story hold?</title>
+    <title>User story checklist</title>
     <epigraph xml:lang="ja">
       <simpara><!-- TODO: add a Japanese epigraph with attribution and bibliography entry --></simpara>
     </epigraph>
     <simpara>
-      Before acting on a user story, reread it with a sceptic’s eye.
-      While the feature is still on paper and the resolution still a hope, ask three questions:
+      Before acting on a user story, reread it with a sceptic’s eye and ask three questions:
     </simpara>
     <orderedlist>
       <listitem>
@@ -196,7 +193,7 @@
           <emphasis role="strong">Does it shift value, turning each pain into one or more gains?</emphasis>
           Every pain must end up as a gain.
           The reverse is not required: a gain can stand on its own.
-          If every gain merely mirrors a pain, the feature goes no further than putting things right; extra gains can give people another reason to choose one product over another.
+          If every gain merely mirrors a pain, the feature goes no further than putting things right; extra gains give people more reasons to choose one product over another.
         </simpara>
       </listitem>
     </orderedlist>
@@ -205,8 +202,8 @@
     </simpara>
     <blockquote>
       <simpara>
-        As a prospective contributor evaluating whether to invest time in <productname>Papillon Journey</productname>, I prefer not having to <phrase role="pain">guess the project’s purpose, goals, value propositions, and action plan</phrase> by <phrase role="pain">trawling through GitHub issues or discussions</phrase> — as is often the case in open source.
-        Instead, I want these elements articulated in a concise 2–4-page vision document, so that I can <phrase role="gain">quickly decide whether the project aligns with my interests</phrase>, <phrase role="gain">contribute effectively</phrase>, and <phrase role="gain">share my enthusiasm for it</phrase>.
+        As a <phrase role="role">prospective contributor</phrase> <phrase role="job">evaluating whether to invest time in <productname>Papillon Journey</productname></phrase>, I prefer not having to <phrase role="pain">guess the project’s purpose, goals, value propositions, and action plan</phrase> by <phrase role="pain">trawling through GitHub issues or discussions</phrase> — as is often the case in open source.
+        Instead, I want <phrase role="feature">these elements articulated in a concise 2–4-page vision document</phrase>, so that I can <phrase role="gain">quickly decide whether the project aligns with my interests</phrase>, <phrase role="gain">contribute effectively</phrase>, and <phrase role="gain">share my enthusiasm for it</phrase>.
       </simpara>
     </blockquote>
     <table>
@@ -266,45 +263,61 @@
       When a check fails, do not dismiss it and call the user story finished.
       Pause and take another look:
     </simpara>
-    <variablelist>
-      <varlistentry>
-        <term>A pain is not relieved.</term>
-        <listitem>
-          <simpara>
+    <itemizedlist>
+      <listitem>
+        <formalpara>
+          <title>A pain is not relieved</title>
+          <para>
             Take it out.
             If the project still wants to address it, it is material for another user story.
             If that pain really drives the user story, the feature itself needs rethinking.
-          </simpara>
-        </listitem>
-      </varlistentry>
-      <varlistentry>
-        <term>A gain is not unlocked.</term>
-        <listitem>
-          <simpara>
+          </para>
+        </formalpara>
+      </listitem>
+      <listitem>
+        <formalpara>
+          <title>A gain is not unlocked</title>
+          <para>
             Your call.
             Drop it, or keep it as a reminder if the project cares about it and no other user story covers it yet.
             But make it clear somewhere that this user story is not expected to deliver it.
-          </simpara>
-        </listitem>
-      </varlistentry>
-      <varlistentry>
-        <term>A pain is not turned into a gain.</term>
-        <listitem>
-          <simpara>
+          </para>
+        </formalpara>
+      </listitem>
+      <listitem>
+        <formalpara>
+          <title>A pain is not turned into a gain</title>
+          <para>
             Something is off.
             Perhaps the user story leaves the gain unstated; if so, write it down.
             If relieving this pain leads to no gain, rethink the feature or the pain it promises to address.
-          </simpara>
-        </listitem>
-      </varlistentry>
-    </variablelist>
+          </para>
+        </formalpara>
+      </listitem>
+    </itemizedlist>
     <simpara>
-      The checks reveal one unaddressed expectation in Joséphine’s story: <quote>contributing effectively</quote> needs its own user story.
+      The checks reveal one unresolved expectation in Joséphine’s story: <quote>contributing effectively</quote>.
+      It needs its own user story.
       The vision document can focus on helping her decide whether to join.
     </simpara>
     <simpara>
       Now pick a user story you wrote recently and put it through the three checks.
-      Does it hold, or does it break?
+      Does it hold or does it break?
+    </simpara>
+  </section>
+  <section>
+    <title>Backstory how-to</title>
+    <epigraph xml:lang="zh-Hant">
+      <simpara><!-- TODO: add a Chinese epigraph with attribution and bibliography entry --></simpara>
+    </epigraph>
+  </section>
+  <section>
+    <title>In practice</title>
+    <epigraph xml:lang="ja">
+      <simpara><!-- TODO: add a Japanese epigraph with attribution and bibliography entry --></simpara>
+    </epigraph>
+    <simpara>
+      <!-- TODO: explain how user stories are used for change requests and value propositions, linking to the relevant documentation. -->
     </simpara>
   </section>
 </chapter>

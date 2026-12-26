@@ -10,22 +10,22 @@
     xmlns="http://docbook.org/ns/docbook"
     version="5.1">
   <glossterm>User experience design</glossterm>
-  <acronym>UX design</acronym>
   <glossdef>
     <simpara>
-      The design of intuitive and engaging user experiences that harmonise business goals with user needs, grounding decisions in user research and testing.
+      The design of intuitive and engaging <glossterm linkend="term-user-experience" baseform="User experience">user experiences</glossterm> that harmonise business goals with user needs, grounding decisions in user research and testing.
     </simpara>
     <glossseealso otherterm="term-art-direction">Art direction</glossseealso>
     <glossseealso otherterm="term-formal-engineering">Formal engineering</glossseealso>
     <glossseealso otherterm="term-integrated-engineering-environment">Integrated engineering environment</glossseealso>
     <glossseealso otherterm="term-requirement">Requirement</glossseealso>
     <glossseealso otherterm="term-usability">Usability</glossseealso>
+    <glossseealso otherterm="term-user-experience">User experience</glossseealso>
   </glossdef>
 </glossentry>
 <!--
   # Changelog
 
-  ## Product Story 1 — 2026-10-07
+  ## Product Story 1 — 2026-11-01
 
   ### Authors
 
@@ -34,7 +34,7 @@
   ### Agents
 
   - Claude Code: Sonnet 5.5
-  - Codex: GPT-5.5
+  - Codex: GPT-6.1 Sol
 
   ### Added
 

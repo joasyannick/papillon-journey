@@ -18,13 +18,12 @@
   <xi:include href="documentation.xml"/>
   <xi:include href="writing.xml"/>
   <xi:include href="change-control.xml"/>
-  <xi:include href="narratives.xml"/>
   <xi:include href="licensing.xml"/>
 </part>
 <!--
   # Changelog
 
-  ## Product Story 1 — 2026-10-07
+  ## Product Story 1 — 2026-10-10
 
   ### Authors
 
@@ -33,7 +32,7 @@
   ### Agents
 
   - Claude Code: Sonnet 5.5
-  - Codex: GPT-5.6 Sol
+  - Codex: GPT-6 Sol
 
   ### Added
 

@@ -5,14 +5,14 @@
   SPDX-License-Identifier: GPL-3.0-or-later
 -->
 <biblioentry
-    xml:id="story-1-product-vision"
+    xml:id="ςε1"
     xml:lang="en-GB"
     xmlns="http://docbook.org/ns/docbook"
     version="5.1"
     xmlns:xi="http://www.w3.org/2001/XInclude">
-  <abbrev>ϛε1</abbrev>
+  <abbrev>ςε1</abbrev>
   <biblioset relation="article">
-    <biblioid class="pubsnumber">ϛε1</biblioid>
+    <biblioid class="pubsnumber">ςε1</biblioid>
     <title>Product vision</title>
     <pubdate></pubdate>
     <releaseinfo>Éclosion 0.1.0</releaseinfo>
@@ -27,7 +27,7 @@
 <!--
   # Changelog
 
-  ## Product Story 1 — 2026-10-07
+  ## Product Story 1 — 2026-12-25
 
   ### Authors
 

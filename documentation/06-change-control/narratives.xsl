@@ -48,10 +48,12 @@
       <xsl:call-template name="generate-introduction">
         <xsl:with-param name="narrative" select="$narrative"/>
       </xsl:call-template>
-      <xsl:apply-templates select="docbook:*[not(self::docbook:info)]"/>
+      <xsl:apply-templates select="docbook:*[not(self::docbook:info or self::docbook:bibliography)]"/>
       <xsl:call-template name="generate-activity-notes">
         <xsl:with-param name="narrative" select="$narrative"/>
       </xsl:call-template>
+      <!-- A bibliography ends an article, after the sections. -->
+      <xsl:apply-templates select="docbook:bibliography"/>
     </xsl:element>
   </xsl:template>
 
@@ -129,7 +131,7 @@
 <!--
   # Changelog
 
-  ## Product Story 1 — 2026-10-07
+  ## Product Story 1 — 2026-12-26
 
   ### Authors
 

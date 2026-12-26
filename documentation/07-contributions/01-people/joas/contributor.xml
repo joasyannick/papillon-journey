@@ -24,13 +24,13 @@
   <persona>
     <portfolio website="GitHub" url="https://github.com/joasyannick" />
     <social network="LinkedIn" url="https://www.linkedin.com/in/joas-yannick-kinouani"/>
-    <webTv channel="LocalFrequenciesFM" url="https://www.youtube.com/@LocalFrequenciesFM"/>
+    <web-tv channel="LocalFrequenciesFM" url="https://www.youtube.com/@LocalFrequenciesFM"/>
   </persona>
 </contributor>
 <!--
   # Changelog
 
-  ## Product Story 1 — 2026-10-07
+  ## Product Story 1 — 2026-10-08
 
   ### Authors
 

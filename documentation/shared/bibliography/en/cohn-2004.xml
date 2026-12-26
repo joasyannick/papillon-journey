@@ -9,16 +9,16 @@
     xml:lang="en-US"
     xmlns="http://docbook.org/ns/docbook"
     version="5.1">
-  <abbrev>Cohn 2004</abbrev>
+  <abbrev>Cohn</abbrev>
   <biblioset relation="book">
     <biblioid class="isbn">978-0-321-20568-1</biblioid>
     <title>User Stories Applied</title>
     <subtitle>For Agile Software Development</subtitle>
-    <pubdate>2004-03-01</pubdate>
+    <pubdate>2004</pubdate>
     <author>
       <personname>
-        <givenname>Mike</givenname>
         <surname>Cohn</surname>
+        <givenname>Mike</givenname>
       </personname>
     </author>
     <publisher>
@@ -34,7 +34,7 @@
 <!--
   # Changelog
 
-  ## Product Story 1 — 2026-10-07
+  ## Product Story 1 — 2026-12-26
 
   ### Authors
 
@@ -42,6 +42,7 @@
 
   ### Agents
 
+  - Claude Code: Sonnet 5.5
   - Codex: GPT-6 Sol
 
   ### Added

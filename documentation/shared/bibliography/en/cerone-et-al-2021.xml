@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Chrysalide Learning
+  SPDX-FileCopyrightText: 2026 Joas Yannick Kinouani
+  SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<biblioentry
+    xml:id="cerone-et-al-2021"
+    xml:lang="en"
+    xmlns="http://docbook.org/ns/docbook"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    version="5.1">
+  <abbrev>Cerone et al.</abbrev>
+  <biblioset relation="chapter">
+    <title>Rooting Formal Methods Within Higher Education Curricula for Computer Science and Software Engineering</title>
+    <subtitle>A White Paper</subtitle>
+    <authorgroup>
+      <author>
+        <personname>
+          <surname>Cerone</surname>
+          <givenname>Antonio</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Roggenbach</surname>
+          <givenname>Markus</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Davenport</surname>
+          <givenname>James</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Denner</surname>
+          <givenname>Casey</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Farrell</surname>
+          <givenname>Marie</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Haveraaen</surname>
+          <givenname>Magne</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Moller</surname>
+          <givenname>Faron</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Körner</surname>
+          <givenname>Philipp</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Krings</surname>
+          <givenname>Sebastian</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Ölveczky</surname>
+          <givenname>Peter</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Schlingloff</surname>
+          <givenname>Bernd-Holger</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Shilov</surname>
+          <givenname>Nikolay</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Zhumagambetov</surname>
+          <givenname>Rustam</givenname>
+        </personname>
+      </author>
+    </authorgroup>
+  </biblioset>
+  <biblioset relation="proceedings">
+    <title>Formal Methods – Fun for Everybody</title>
+    <editor>
+      <personname>
+        <surname>Cerone</surname>
+        <givenname>Antonio</givenname>
+      </personname>
+    </editor>
+    <editor>
+      <personname>
+        <surname>Roggenbach</surname>
+        <givenname>Markus</givenname>
+      </personname>
+    </editor>
+    <pubdate>2021</pubdate>
+    <publisher>
+      <publishername>Springer</publishername>
+    </publisher>
+  </biblioset>
+  <biblioset relation="series">
+    <title>Communications in Computer and Information Science</title>
+    <volumenum>1301</volumenum>
+    <pagenums>1–26</pagenums>
+  </biblioset>
+  <biblioid class="doi" xlink:href="https://doi.org/10.1007/978-3-030-71374-4_1">10.1007/978-3-030-71374-4_1</biblioid>
+</biblioentry>
+<!--
+  # Changelog
+
+  ## Product Story 1 — 2026-12-26
+
+  ### Authors
+
+  - Joas Yannick Kinouani
+
+  ### Agents
+
+  - Claude Code: Sonnet 5.5
+
+  ### Added
+
+  - Made _Rooting Formal Methods Within Higher Education Curricula for Computer Science and Software Engineering_ citable.
+-->

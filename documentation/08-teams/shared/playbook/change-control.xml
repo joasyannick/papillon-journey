@@ -10,21 +10,19 @@
     version="5.1"
     xmlns:xi="http://www.w3.org/2001/XInclude">
   <info>
-    <title>Change Control</title>
-    <pubdate></pubdate>
-    <date role="modified">2026-10-07</date>
+    <title>Change control</title>
     <authorgroup>
       <xi:include href="../../../07-contributions/01-people/joas/author.gen.xml"/>
     </authorgroup>
     <revhistory>
       <revision>
         <revnumber>Draft 0.1 — Product Story 1</revnumber>
-        <date role="pubdate"></date>
+        <date>2026-12-26</date>
         <xi:include href="../../../07-contributions/01-people/joas/author.gen.xml"/>
         <revdescription>
           <simpara>Agents:</simpara>
           <itemizedlist>
-            <listitem><simpara>Claude Code: Sonnet 5.5</simpara></listitem>
+            <listitem><simpara>Claude Code: Sonnet 5.6</simpara></listitem>
             <listitem><simpara>Codex: GPT-5.6 Sol, GPT-6 Astra</simpara></listitem>
           </itemizedlist>
           <simpara>Added:</simpara>
@@ -46,14 +44,14 @@
   </epigraph>
   <note role="standards">
     <title>Applicable standards</title>
-    <bibliolist>
-      <bibliomixed role="expanded"><biblioref linkend="iso-2019"/></bibliomixed>
+    <bibliolist role="expanded">
+      <bibliomixed><biblioref linkend="iso-2019"/></bibliomixed>
     </bibliolist>
   </note>
   <note role="guidance">
     <title>Guiding references</title>
-    <bibliolist>
-      <bibliomixed role="expanded"><biblioref linkend="lacan-2024"/></bibliomixed>
+    <bibliolist role="expanded">
+      <bibliomixed><biblioref linkend="lacan-2024"/></bibliomixed>
     </bibliolist>
   </note>
   <section>
@@ -210,7 +208,7 @@
     <simpara>
       The DocBook article can be extracted into a standalone document using the narratives stylesheet:
     </simpara>
-    <programlisting>java -jar documentation/tools/saxon/home-edition/12.7/saxon-he-12.7.jar \
+    <programlisting>java -cp "documentation/tools/xmlcalabash/3.1.4/*" net.sf.saxon.Transform \
   -s:documentation/06-change-control/<replaceable>path/to/narrative.xml</replaceable> \
   -xsl:documentation/06-change-control/narratives.xsl \
   -o:documentation/06-change-control/<replaceable>path/to/narrative.gen.xml</replaceable></programlisting>

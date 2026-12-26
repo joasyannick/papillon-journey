@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Chrysalide Learning
+  SPDX-FileCopyrightText: 2026 Joas Yannick Kinouani
+  SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<biblioentry
+    xml:id="ohearn-2018"
+    xml:lang="en"
+    xmlns="http://docbook.org/ns/docbook"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    version="5.1">
+  <abbrev>O’Hearn</abbrev>
+  <biblioset relation="chapter">
+    <title>Continuous Reasoning</title>
+    <subtitle>Scaling the impact of formal methods</subtitle>
+    <author>
+      <personname>
+        <surname>O’Hearn</surname>
+        <givenname>Peter W.</givenname>
+      </personname>
+    </author>
+  </biblioset>
+  <biblioset relation="proceedings">
+    <title>Proceedings of the 33rd Annual ACM/IEEE Symposium on Logic in Computer Science</title>
+    <pubdate>2018</pubdate>
+    <pagenums>13–25</pagenums>
+    <publisher>
+      <publishername>Association for Computing Machinery</publishername>
+    </publisher>
+  </biblioset>
+  <biblioid class="doi" xlink:href="https://doi.org/10.1145/3209108.3209109">10.1145/3209108.3209109</biblioid>
+</biblioentry>
+<!--
+  # Changelog
+
+  ## Product Story 1 — 2026-12-26
+
+  ### Authors
+
+  - Joas Yannick Kinouani
+
+  ### Agents
+
+  - Claude Code: Sonnet 5.5
+  - Codex: GPT-6.2 Sol
+
+  ### Added
+
+  - Made _Continuous Reasoning_ citable.
+-->

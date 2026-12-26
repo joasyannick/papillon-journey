@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Chrysalide Learning
+  SPDX-FileCopyrightText: 2026 Joas Yannick Kinouani
+  SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<biblioentry
+    xml:id="floyd-1967"
+    xml:lang="en"
+    xmlns="http://docbook.org/ns/docbook"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    version="5.1">
+  <abbrev>Floyd</abbrev>
+  <biblioset relation="chapter">
+    <title>Assigning Meanings to Programs</title>
+    <author>
+      <personname>
+        <surname>Floyd</surname>
+        <givenname>Robert W.</givenname>
+      </personname>
+    </author>
+    <pagenums>19–32</pagenums>
+  </biblioset>
+  <biblioset relation="proceedings">
+    <title>Mathematical Aspects of Computer Science</title>
+    <editor>
+      <personname>
+        <surname>Schwartz</surname>
+        <givenname>Jacob T.</givenname>
+      </personname>
+    </editor>
+    <pubdate>1967</pubdate>
+    <publisher>
+      <publishername>American Mathematical Society</publishername>
+    </publisher>
+  </biblioset>
+  <biblioset relation="series">
+    <title>Proceedings of Symposia in Applied Mathematics</title>
+    <volumenum>19</volumenum>
+  </biblioset>
+  <biblioid class="doi" xlink:href="https://doi.org/10.1090/psapm/019/0235771">10.1090/psapm/019/0235771</biblioid>
+</biblioentry>
+<!--
+  # Changelog
+
+  ## Product Story 1 — 2026-12-26
+
+  ### Authors
+
+  - Joas Yannick Kinouani
+
+  ### Agents
+
+  - Claude Code: Sonnet 5.5
+  - Codex: GPT-6.2 Sol
+
+  ### Added
+
+  - Made _Assigning Meanings to Programs_ citable.
+-->

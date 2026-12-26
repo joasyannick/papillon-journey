@@ -9,16 +9,16 @@
     xml:lang="en-US"
     xmlns="http://docbook.org/ns/docbook"
     version="5.1">
-  <abbrev>McKee 1997</abbrev>
+  <abbrev>McKee</abbrev>
   <biblioset relation="book">
     <biblioid class="isbn">978-0-06-039168-3</biblioid>
     <title>Story</title>
-    <subtitle>Substance, structure, style, and the principles of screenwriting</subtitle>
+    <subtitle>Substance, Structure, Style and the Principles of Screenwriting</subtitle>
     <pubdate>1997</pubdate>
     <author>
       <personname>
-        <givenname>Robert</givenname>
         <surname>McKee</surname>
+        <givenname>Robert</givenname>
       </personname>
     </author>
     <copyright>
@@ -38,7 +38,7 @@
 <!--
   # Changelog
 
-  ## Product Story 1 — 2026-10-07
+  ## Product Story 1 — 2026-12-26
 
   ### Authors
 

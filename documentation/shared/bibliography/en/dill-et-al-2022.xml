@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Chrysalide Learning
+  SPDX-FileCopyrightText: 2026 Joas Yannick Kinouani
+  SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<biblioentry
+    xml:id="dill-et-al-2022"
+    xml:lang="en"
+    xmlns="http://docbook.org/ns/docbook"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    version="5.1">
+  <abbrev>Dill et al.</abbrev>
+  <biblioset relation="chapter">
+    <title>Fast and Reliable Formal Verification of Smart Contracts with the Move Prover</title>
+    <authorgroup>
+      <author>
+        <personname>
+          <surname>Dill</surname>
+          <givenname>David</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Grieskamp</surname>
+          <givenname>Wolfgang</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Park</surname>
+          <givenname>Junkil</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Qadeer</surname>
+          <givenname>Shaz</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Xu</surname>
+          <givenname>Meng</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Zhong</surname>
+          <givenname>Emma</givenname>
+        </personname>
+      </author>
+    </authorgroup>
+    <pagenums>183–200</pagenums>
+  </biblioset>
+  <biblioset relation="proceedings">
+    <title>Tools and Algorithms for the Construction and Analysis of Systems</title>
+    <editor>
+      <personname>
+        <surname>Fisman</surname>
+        <givenname>Dana</givenname>
+      </personname>
+    </editor>
+    <editor>
+      <personname>
+        <surname>Roşu</surname>
+        <givenname>Grigore</givenname>
+      </personname>
+    </editor>
+    <pubdate>2022</pubdate>
+    <publisher>
+      <publishername>Springer</publishername>
+    </publisher>
+  </biblioset>
+  <biblioset relation="series">
+    <title>Lecture Notes in Computer Science</title>
+    <volumenum>13243</volumenum>
+  </biblioset>
+  <biblioid class="doi" xlink:href="https://doi.org/10.1007/978-3-030-99524-9_10">10.1007/978-3-030-99524-9_10</biblioid>
+</biblioentry>
+<!--
+  # Changelog
+
+  ## Product Story 1 — 2026-12-26
+
+  ### Authors
+
+  - Joas Yannick Kinouani
+
+  ### Agents
+
+  - Claude Code: Sonnet 5.5
+  - Codex: GPT-6.2 Sol
+
+  ### Added
+
+  - Made _Fast and Reliable Formal Verification of Smart Contracts with the Move Prover_ citable.
+-->

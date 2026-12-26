@@ -7,14 +7,15 @@
 <story
     id="1"
     slug="narrative-slug"
-    backstory="fiction"
+    origin="fiction"
     xmlns="http://chrysalide-learning.coop/ns/narratives"
     xmlns:doc="http://docbook.org/ns/docbook"
     xmlns:xi="http://www.w3.org/2001/XInclude">
   <responsible-team>product</responsible-team>
   <priority>medium</priority>
   <!-- Replace the root element with saga, what-if, tale, epic, or story. -->
-  <!-- Set backstory to true-story (a real-world story), mixed (real and invented elements combined), or fiction (invented). -->
+  <!-- Set origin to true-story (a real person’s experience) or fiction
+       (a constructed account, whether invented, inspired by a real case, or assembled from several experiences). -->
   <!--
   <relations>
     <epic id="1" slug="epic-slug"/>
@@ -31,7 +32,6 @@
     <doc:info>
       <doc:biblioid class="pubsnumber"><!-- TODO: document ID --></doc:biblioid>
       <doc:title><!-- TODO: narrative title --></doc:title>
-      <doc:date role="modified"><!-- TODO: last modified date (YYYY-MM-DD) --></doc:date>
       <doc:pubdate></doc:pubdate>
       <doc:releaseinfo><!-- TODO: release name and version --></doc:releaseinfo>
       <doc:edition><!-- TODO: edition number --></doc:edition>
@@ -40,7 +40,7 @@
       <doc:revhistory>
         <doc:revision>
           <doc:revnumber>Draft 0.1 — Product Story 1</doc:revnumber>
-          <doc:date role="pubdate"></doc:date>
+          <doc:date><!-- TODO: last modified date (YYYY-MM-DD) --></doc:date>
           <!-- TODO: replace with the author's contributor file -->
           <xi:include href="../../../07-contributions/01-people/author/author.gen.xml"/>
           <doc:revdescription>
@@ -79,11 +79,23 @@
     </doc:section>
     <doc:section role="playbooks">
       <doc:title>Applied playbooks</doc:title>
-      <doc:bibliolist>
-        <!-- TODO: xi:include every shared bibliography entry for the playbook
-             chapters governing this narrative; at least one entry required. -->
+      <doc:bibliolist role="expanded">
+        <!-- TODO: add a doc:bibliomixed wrapping one doc:biblioref for each playbook
+             chapter governing this narrative; at least one is required. -->
       </doc:bibliolist>
     </doc:section>
+    <!-- A story cites only the playbook chapters it applies, and it tells its story without
+         any other document, so its bibliography has the one division Project documents, with
+         the entry of each chapter in the list above, and no sources and no epigraphs. -->
+    <!--
+    <doc:bibliography>
+      <doc:title>References</doc:title>
+      <doc:bibliodiv>
+        <doc:title>Project documents</doc:title>
+        <xi:include href="../../../shared/bibliography/en/01.xml"/>
+      </doc:bibliodiv>
+    </doc:bibliography>
+    -->
   </doc:article>
   <activities>
     <!-- TODO: keep only the activities that apply to the user story. -->
@@ -100,7 +112,7 @@
 <!--
   # Changelog
 
-  ## Product Story 1 — 2026-10-07
+  ## Product Story 1 — 2026-12-26
 
   ### Authors
 
@@ -109,7 +121,7 @@
   ### Agents
 
   - Claude Code: Sonnet 5.5
-  - Codex: GPT-5.6 Sol
+  - Codex: GPT-6 Sol
 
   ### Added
 

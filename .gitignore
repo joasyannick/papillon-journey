@@ -8,9 +8,12 @@
 # Claude Code files
 .claude/
 
+# Documentation build output
+/documentation/build/
+
 # # Changelog
 #
-# ## Product Story 1 — 2026-10-07
+# ## Product Story 1 — 2026-12-26
 #
 # ### Authors
 #
@@ -25,3 +28,4 @@
 #
 # - Excluded Oxygen XML project files.
 # - Excluded Claude Code files.
+# - Excluded documentation build output.

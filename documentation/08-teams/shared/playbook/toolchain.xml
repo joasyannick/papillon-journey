@@ -11,15 +11,13 @@
     xmlns:xi="http://www.w3.org/2001/XInclude">
   <info>
     <title>Toolchain</title>
-    <pubdate></pubdate>
-    <date role="modified">2026-10-07</date>
     <authorgroup>
       <xi:include href="../../../07-contributions/01-people/joas/author.gen.xml"/>
     </authorgroup>
     <revhistory>
       <revision>
         <revnumber>Draft 0.1 — Product Story 1</revnumber>
-        <date role="pubdate"></date>
+        <date>2026-12-24</date>
         <xi:include href="../../../07-contributions/01-people/joas/author.gen.xml"/>
         <revdescription>
           <simpara>Agents:</simpara>
@@ -52,45 +50,107 @@
     </epigraph>
     <variablelist>
       <varlistentry>
-        <term>Saxon HE 12.7</term>
+        <term>XML Calabash 3.1.4</term>
         <listitem>
           <simpara>
-            XSLT processor used to run transformations.
-            Located at <filename>documentation/tools/saxon/</filename>.
+            XProc processor that runs the build pipelines.
+            Located at <filename>documentation/tools/xmlcalabash/3.1.4/</filename>, together with the libraries it needs.
           </simpara>
         </listitem>
       </varlistentry>
       <varlistentry>
-        <term>Jing</term>
+        <term>Saxon HE 12.10</term>
         <listitem>
           <simpara>
-            RELAX NG validator.
-            Located at <filename>documentation/tools/jing/</filename>.
+            XSLT processor, used by the pipelines and to run transformations directly.
+            Shipped in the XML Calabash directory.
           </simpara>
         </listitem>
       </varlistentry>
       <varlistentry>
-        <term>SchXslt2 1.11.1</term>
+        <term>Jing 20241231</term>
         <listitem>
           <simpara>
-            Compiles Schematron schemas into XSLT validation stylesheets, run with Saxon.
-            Located at <filename>documentation/tools/schematron/schxslt2/</filename>.
+            RELAX NG validator, used by the pipelines to validate against DocBook.
+            Shipped in the XML Calabash directory.
+          </simpara>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term>SchXslt2 1.11.3</term>
+        <listitem>
+          <simpara>
+            Compiles Schematron schemas into XSLT validation stylesheets, used by the pipelines to check the rules that schemas cannot express.
+            Embedded in the XML Calabash jar.
           </simpara>
         </listitem>
       </varlistentry>
     </variablelist>
   </section>
   <section>
-    <title>Runtime dependencies</title>
+    <title>Building the documents</title>
     <epigraph xml:lang="zh-Hant">
       <simpara><!-- TODO: add a Chinese epigraph with attribution and bibliography entry --></simpara>
+    </epigraph>
+    <simpara>
+      Run the build from the root of the repository:
+    </simpara>
+    <programlisting>java -cp "documentation/tools/xmlcalabash/3.1.4/*" com.xmlcalabash.app.Main \
+  documentation/build.xpl</programlisting>
+    <simpara>
+      The pipeline in <filename>documentation/build.xpl</filename> takes the vision and the playbook through the same five steps, and stops at the first one that fails:
+      it resolves the XIncludes, validates the result against DocBook 5.1 — including that every reference such as a <tag class="attribute">linkend</tag> points to an element that exists —, checks the citation rules in <filename>documentation/templates/citations.sch</filename> and the convention rules in <filename>documentation/templates/conventions.sch</filename>, and renders HTML.
+      A failure ends the run with a nonzero exit code and a report naming the rule and the place in the document, so the command also serves as a check before every commit.
+    </simpara>
+    <simpara>
+      The HTML lands in <filename>documentation/build/</filename>, which Git ignores.
+      To build another document, add it to the list at the top of the pipeline, with the stylesheet that renders it: <filename>article.xsl</filename> for an article, <filename>book.xsl</filename> for a book.
+    </simpara>
+  </section>
+  <section>
+    <title>Running a single check or transformation</title>
+    <epigraph xml:lang="ja">
+      <simpara><!-- TODO: add a Japanese epigraph with attribution and bibliography entry --></simpara>
+    </epigraph>
+    <simpara>
+      To check one document against one Schematron schema, outside the build, use the generic pipeline.
+      It prints nothing when the document passes:
+    </simpara>
+    <programlisting>java -cp "documentation/tools/xmlcalabash/3.1.4/*" com.xmlcalabash.app.Main \
+  documentation/schematron.xpl \
+  schema=<replaceable>path/to/rules.sch</replaceable> document=<replaceable>path/to/document.xml</replaceable></programlisting>
+    <simpara>
+      To run an XSLT transformation, call Saxon through the same class path:
+    </simpara>
+    <programlisting>java -cp "documentation/tools/xmlcalabash/3.1.4/*" net.sf.saxon.Transform \
+  -s:<replaceable>source.xml</replaceable> -xsl:<replaceable>stylesheet.xsl</replaceable> -o:<replaceable>result.xml</replaceable></programlisting>
+    <simpara>
+      The commands in the other chapters of this playbook use this form.
+    </simpara>
+  </section>
+  <section>
+    <title>Updating the bundled tools</title>
+    <epigraph xml:lang="zh-Hant">
+      <simpara><!-- TODO: add a Chinese epigraph with attribution and bibliography entry --></simpara>
+    </epigraph>
+    <simpara>
+      The directory holds libraries taken from Maven Central, each verified against the checksum the repository publishes, and only the ones the pipelines load; the full XML Calabash distribution weighs more than ten times as much, mostly in features the project does not use.
+      To upgrade, download the new versions into a new, version-numbered directory, run the build with <literal>java -verbose:class</literal> placed before <literal>-cp</literal>, and keep the libraries named as the source of the loaded classes.
+      A library missing from the set shows up as a <literal>NoClassDefFoundError</literal> the first time a step needs it, and the answer is to add it.
+      Declare the licence of every library in <filename>REUSE.toml</filename>, then remove the old directory.
+    </simpara>
+  </section>
+  <section>
+    <title>Runtime dependencies</title>
+    <epigraph xml:lang="ja">
+      <simpara><!-- TODO: add a Japanese epigraph with attribution and bibliography entry --></simpara>
     </epigraph>
     <variablelist>
       <varlistentry>
         <term>Java 21 or later</term>
         <listitem>
           <simpara>
-            Required to run Saxon and Jing.
+            Required to run XML Calabash and Saxon.
             Install OpenJDK 21 via your system package manager (for example, <package>default-jdk</package> on Debian-based systems).
           </simpara>
         </listitem>

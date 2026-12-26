@@ -63,7 +63,7 @@
       <xs:element name="portfolio" type="WebsiteType" minOccurs="0" maxOccurs="unbounded"/>
       <xs:element name="blog" type="WebsiteType" minOccurs="0" maxOccurs="unbounded"/>
       <xs:element name="social" type="SocialType" minOccurs="0" maxOccurs="unbounded"/>
-      <xs:element name="webTv" type="WebTvType" minOccurs="0" maxOccurs="unbounded"/>
+      <xs:element name="web-tv" type="WebTvType" minOccurs="0" maxOccurs="unbounded"/>
     </xs:sequence>
   </xs:complexType>
 
@@ -93,7 +93,7 @@
 <!--
   # Changelog
 
-  ## Product Story 1 — 2026-10-07
+  ## Product Story 1 — 2026-10-08
 
   ### Authors
 

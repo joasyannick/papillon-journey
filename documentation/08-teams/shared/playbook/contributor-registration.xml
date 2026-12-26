@@ -11,15 +11,13 @@
     xmlns:xi="http://www.w3.org/2001/XInclude">
   <info>
     <title>Contributor registration</title>
-    <pubdate></pubdate>
-    <date role="modified">2026-10-07</date>
     <authorgroup>
       <xi:include href="../../../07-contributions/01-people/joas/author.gen.xml"/>
     </authorgroup>
     <revhistory>
       <revision>
         <revnumber>Draft 0.1 — Product Story 1</revnumber>
-        <date role="pubdate"></date>
+        <date>2026-12-24</date>
         <xi:include href="../../../07-contributions/01-people/joas/author.gen.xml"/>
         <revdescription>
           <simpara>Agents:</simpara>
@@ -59,16 +57,12 @@
   documentation/07-contributions/01-people/<replaceable>username</replaceable>/contributor.xml</programlisting>
     <simpara>
       Then check the Schematron rules, which cover constraints the schema itself can't express.
-      Compile the rules into a validation stylesheet, then run it against the profile and inspect the report for <tag>svrl:failed-assert</tag> elements — none means the profile passes:
+      The command prints nothing when the profile passes, and stops with a report of the failed assertions when it doesn't:
     </simpara>
-    <programlisting>java -jar documentation/tools/saxon/home-edition/12.7/saxon-he-12.7.jar \
-  -s:documentation/07-contributions/01-people/contributor.sch \
-  -xsl:documentation/tools/schematron/schxslt2/1.11.1/transpile.xsl \
-  -o:/tmp/contributor-validator.xsl
-
-java -jar documentation/tools/saxon/home-edition/12.7/saxon-he-12.7.jar \
-  -s:documentation/07-contributions/01-people/<replaceable>username</replaceable>/contributor.xml \
-  -xsl:/tmp/contributor-validator.xsl</programlisting>
+    <programlisting>java -cp "documentation/tools/xmlcalabash/3.1.4/*" com.xmlcalabash.app.Main \
+  documentation/schematron.xpl \
+  schema=documentation/07-contributions/01-people/contributor.sch \
+  document=documentation/07-contributions/01-people/<replaceable>username</replaceable>/contributor.xml</programlisting>
   </section>
   <section>
     <title>DocBook fragment generation</title>
@@ -80,24 +74,24 @@ java -jar documentation/tools/saxon/home-edition/12.7/saxon-he-12.7.jar \
       Pass <literal>role=editor</literal> to generate the equivalent <tag>editor</tag> fragments instead, for edited-work cases.
       Regenerate them with Saxon after any change to the profile:
     </simpara>
-    <programlisting>java -jar documentation/tools/saxon/home-edition/12.7/saxon-he-12.7.jar \
+    <programlisting>java -cp "documentation/tools/xmlcalabash/3.1.4/*" net.sf.saxon.Transform \
   -s:documentation/07-contributions/01-people/<replaceable>username</replaceable>/contributor.xml \
   -xsl:documentation/07-contributions/01-people/contributor.xsl \
   -o:documentation/07-contributions/01-people/<replaceable>username</replaceable>/author.gen.xml
 
-java -jar documentation/tools/saxon/home-edition/12.7/saxon-he-12.7.jar \
+java -cp "documentation/tools/xmlcalabash/3.1.4/*" net.sf.saxon.Transform \
   -s:documentation/07-contributions/01-people/<replaceable>username</replaceable>/contributor.xml \
   -xsl:documentation/07-contributions/01-people/contributor.xsl \
   -o:documentation/07-contributions/01-people/<replaceable>username</replaceable>/author-name.gen.xml \
   detail=name
 
-java -jar documentation/tools/saxon/home-edition/12.7/saxon-he-12.7.jar \
+java -cp "documentation/tools/xmlcalabash/3.1.4/*" net.sf.saxon.Transform \
   -s:documentation/07-contributions/01-people/<replaceable>username</replaceable>/contributor.xml \
   -xsl:documentation/07-contributions/01-people/contributor.xsl \
   -o:documentation/07-contributions/01-people/<replaceable>username</replaceable>/editor.gen.xml \
   role=editor
 
-java -jar documentation/tools/saxon/home-edition/12.7/saxon-he-12.7.jar \
+java -cp "documentation/tools/xmlcalabash/3.1.4/*" net.sf.saxon.Transform \
   -s:documentation/07-contributions/01-people/<replaceable>username</replaceable>/contributor.xml \
   -xsl:documentation/07-contributions/01-people/contributor.xsl \
   -o:documentation/07-contributions/01-people/<replaceable>username</replaceable>/editor-name.gen.xml \

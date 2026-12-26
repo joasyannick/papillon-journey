@@ -15,10 +15,9 @@
   <iteration number="1"/>
   <doc:article xml:lang="en-GB" version="5.1">
     <doc:info>
-      <doc:biblioid class="pubsnumber">ϛε1β</doc:biblioid>
+      <doc:biblioid class="pubsnumber">ςε1β</doc:biblioid>
       <doc:title>Product vision</doc:title>
       <doc:subtitle>Evaluation</doc:subtitle>
-      <doc:date role="modified">2026-10-07</doc:date>
       <doc:pubdate></doc:pubdate>
       <doc:releaseinfo>Éclosion 0.1.0</doc:releaseinfo>
       <doc:edition>0.1</doc:edition>
@@ -36,7 +35,7 @@
       <doc:revhistory>
         <doc:revision>
           <doc:revnumber>Draft 0.1 — Product Story 1</doc:revnumber>
-          <doc:date role="pubdate"></doc:date>
+          <doc:date>2026-12-26</doc:date>
           <xi:include href="../../../../07-contributions/01-people/joas/author.gen.xml"/>
           <doc:revdescription>
             <doc:simpara>Agents:</doc:simpara>
@@ -46,7 +45,7 @@
             </doc:itemizedlist>
             <doc:simpara>Added:</doc:simpara>
             <doc:itemizedlist>
-              <doc:listitem><doc:simpara>Scaffolded the evaluation document.</doc:simpara></doc:listitem>
+              <doc:listitem><doc:simpara>Scaffolded evaluation notes.</doc:simpara></doc:listitem>
             </doc:itemizedlist>
           </doc:revdescription>
         </doc:revision>

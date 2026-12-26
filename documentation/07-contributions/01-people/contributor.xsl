@@ -45,12 +45,12 @@
       <xsl:attribute name="xml:lang">en-GB</xsl:attribute>
       <xsl:attribute name="version">5.1</xsl:attribute>
       <personname>
+        <xsl:if test="contrib:name/contrib:family">
+          <surname><xsl:value-of select="contrib:name/contrib:family"/></surname>
+        </xsl:if>
         <givenname><xsl:value-of select="contrib:name/contrib:given"/></givenname>
         <xsl:if test="contrib:name/contrib:additional">
           <othername><xsl:value-of select="contrib:name/contrib:additional"/></othername>
-        </xsl:if>
-        <xsl:if test="contrib:name/contrib:family">
-          <surname><xsl:value-of select="contrib:name/contrib:family"/></surname>
         </xsl:if>
       </personname>
       <xsl:if test="$detail = 'full'">
@@ -70,7 +70,7 @@
 <!--
   # Changelog
 
-  ## Product Story 1 — 2026-10-07
+  ## Product Story 1 — 2026-12-26
 
   ### Authors
 

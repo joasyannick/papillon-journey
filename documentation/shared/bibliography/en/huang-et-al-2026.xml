@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Chrysalide Learning
+  SPDX-FileCopyrightText: 2026 Joas Yannick Kinouani
+  SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<biblioentry
+    xml:id="huang-et-al-2026"
+    xml:lang="en"
+    xmlns="http://docbook.org/ns/docbook"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    version="5.1">
+  <abbrev>Huang et al.</abbrev>
+  <biblioset relation="article">
+    <title>Lessons from Formally Verified Deployed Software Systems</title>
+    <authorgroup>
+      <author>
+        <personname>
+          <surname>Huang</surname>
+          <givenname>Li</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Ebersold</surname>
+          <givenname>Sophie</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Kogtenkov</surname>
+          <givenname>Alexander</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Meyer</surname>
+          <givenname>Bertrand</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Liu</surname>
+          <givenname>Yinling</givenname>
+        </personname>
+      </author>
+    </authorgroup>
+    <pagenums>1–37</pagenums>
+    <bibliomisc>Article 212</bibliomisc>
+  </biblioset>
+  <biblioset relation="journal">
+    <title>ACM Computing Surveys</title>
+    <volumenum>58</volumenum>
+    <issuenum>8</issuenum>
+    <pubdate>2026</pubdate>
+  </biblioset>
+  <biblioid class="doi" xlink:href="https://doi.org/10.1145/3785652">10.1145/3785652</biblioid>
+</biblioentry>
+<!--
+  # Changelog
+
+  ## Product Story 1 — 2026-12-26
+
+  ### Authors
+
+  - Joas Yannick Kinouani
+
+  ### Agents
+
+  - Codex: GPT-6
+
+  ### Added
+
+  - Made _Lessons from Formally Verified Deployed Software Systems_ citable.
+-->

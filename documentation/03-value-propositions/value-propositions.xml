@@ -13,7 +13,6 @@
     <biblioid class="pubsnumber">γ</biblioid>
     <title>Value propositions</title>
     <pubdate></pubdate>
-    <date role="modified">2026-10-07</date>
     <releaseinfo>Éclosion 0.1.0</releaseinfo>
     <edition>0.1</edition>
     <authorgroup>
@@ -30,7 +29,7 @@
     <revhistory>
       <revision>
         <revnumber>Draft 0.1 — Product Story 1</revnumber>
-        <date role="pubdate"></date>
+        <date>2026-12-26</date>
         <xi:include href="../07-contributions/01-people/joas/author.gen.xml"/>
         <revdescription>
           <simpara>Agents:</simpara>
@@ -66,4 +65,26 @@
     <xi:include href="../shared/glossary/engineering.xml"/>
     <xi:include href="../shared/glossary/game-design.xml"/>
   </glossary>
+  <!-- TODO: add the bibliography, which must hold the entry of every playbook chapter cited above
+       and every other source cited, all entries taken from the shared bibliography directory.
+       An entry goes in the one division that suits it best, in this order: the project's own
+       documents, the sources the text cites, and the sources of the epigraphs. A division needs at
+       least one entry, so leave out those that would be empty. -->
+  <!--
+  <bibliography>
+    <title>References</title>
+    <bibliodiv>
+      <title>Project documents</title>
+      <xi:include href="../shared/bibliography/en/01.xml"/>
+    </bibliodiv>
+    <bibliodiv>
+      <title>Sources</title>
+      <xi:include href="../shared/bibliography/en/author-year.xml"/>
+    </bibliodiv>
+    <bibliodiv>
+      <title>Epigraphs</title>
+      <xi:include href="../shared/bibliography/zh/pinyin-author-year.xml"/>
+    </bibliodiv>
+  </bibliography>
+  -->
 </article>

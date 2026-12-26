@@ -49,6 +49,7 @@
   <xi:include href="technical-specification.xml"/>
   <xi:include href="usability.xml"/>
   <xi:include href="user-experience-design.xml"/>
+  <xi:include href="user-experience.xml"/>
   <xi:include href="user-story.xml"/>
   <xi:include href="validation.xml"/>
   <xi:include href="value-proposition.xml"/>
@@ -57,7 +58,7 @@
 <!--
   # Changelog
 
-  ## Product Story 1 — 2026-10-07
+  ## Product Story 1 — 2026-11-01
 
   ### Authors
 
@@ -66,7 +67,7 @@
   ### Agents
 
   - Claude Code: Sonnet 5.5
-  - Codex: GPT-5.6 Sol
+  - Codex: GPT-6.1 Sol
 
   ### Added
 

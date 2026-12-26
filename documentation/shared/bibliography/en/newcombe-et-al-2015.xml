@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Chrysalide Learning
+  SPDX-FileCopyrightText: 2026 Joas Yannick Kinouani
+  SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<biblioentry
+    xml:id="newcombe-et-al-2015"
+    xml:lang="en"
+    xmlns="http://docbook.org/ns/docbook"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    version="5.1">
+  <abbrev>Newcombe et al.</abbrev>
+  <biblioset relation="article">
+    <title>How Amazon Web Services Uses Formal Methods</title>
+    <authorgroup>
+      <author>
+        <personname>
+          <surname>Newcombe</surname>
+          <givenname>Chris</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Rath</surname>
+          <givenname>Tim</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Zhang</surname>
+          <givenname>Fan</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Munteanu</surname>
+          <givenname>Bogdan</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Brooker</surname>
+          <givenname>Marc</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Deardeuff</surname>
+          <givenname>Michael</givenname>
+        </personname>
+      </author>
+    </authorgroup>
+    <pagenums>66–73</pagenums>
+  </biblioset>
+  <biblioset relation="journal">
+    <title>Communications of the ACM</title>
+    <volumenum>58</volumenum>
+    <issuenum>4</issuenum>
+    <pubdate>2015</pubdate>
+  </biblioset>
+  <biblioid class="doi" xlink:href="https://doi.org/10.1145/2699417">10.1145/2699417</biblioid>
+</biblioentry>
+<!--
+  # Changelog
+
+  ## Product Story 1 — 2026-12-26
+
+  ### Authors
+
+  - Joas Yannick Kinouani
+
+  ### Agents
+
+  - Claude Code: Sonnet 5.5
+  - Codex: GPT-6.2 Sol
+
+  ### Added
+
+  - Made _How Amazon Web Services Uses Formal Methods_ citable.
+-->

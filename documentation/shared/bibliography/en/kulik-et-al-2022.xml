@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Chrysalide Learning
+  SPDX-FileCopyrightText: 2026 Joas Yannick Kinouani
+  SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<biblioentry
+    xml:id="kulik-et-al-2022"
+    xml:lang="en"
+    xmlns="http://docbook.org/ns/docbook"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    version="5.1">
+  <abbrev>Kulik et al.</abbrev>
+  <biblioset relation="article">
+    <title>A Survey of Practical Formal Methods for Security</title>
+    <authorgroup>
+      <author>
+        <personname>
+          <surname>Kulik</surname>
+          <givenname>Tomas</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Dongol</surname>
+          <givenname>Brijesh</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Larsen</surname>
+          <givenname>Peter Gorm</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Macedo</surname>
+          <givenname>Hugo Daniel</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Schneider</surname>
+          <givenname>Steve</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Tran-Jørgensen</surname>
+          <givenname>Peter W. V.</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Woodcock</surname>
+          <givenname>James</givenname>
+        </personname>
+      </author>
+    </authorgroup>
+  </biblioset>
+  <biblioset relation="journal">
+    <title>Formal Aspects of Computing</title>
+    <volumenum>34</volumenum>
+    <issuenum>1</issuenum>
+    <pubdate>2022</pubdate>
+    <bibliomisc>Article 5</bibliomisc>
+  </biblioset>
+  <biblioid class="doi" xlink:href="https://doi.org/10.1145/3522582">10.1145/3522582</biblioid>
+</biblioentry>
+<!--
+  # Changelog
+
+  ## Product Story 1 — 2026-12-26
+
+  ### Authors
+
+  - Joas Yannick Kinouani
+
+  ### Agents
+
+  - Claude Code: Sonnet 5.5
+  - Codex: GPT-6.2 Sol
+
+  ### Added
+
+  - Made _A Survey of Practical Formal Methods for Security_ citable.
+-->

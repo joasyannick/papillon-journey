@@ -10,6 +10,7 @@
     xmlns="http://docbook.org/ns/docbook"
     version="5.1"
     xmlns:xi="http://www.w3.org/2001/XInclude">
+  <abbrev>ββ: Defining a vision</abbrev>
   <biblioset relation="chapter">
     <title>Defining a vision</title>
     <authorgroup>
@@ -32,7 +33,7 @@
 <!--
   # Changelog
 
-  ## Product Story 1 — 2026-10-07
+  ## Product Story 1 — 2026-12-25
 
   ### Authors
 

@@ -13,7 +13,6 @@
     <biblioid class="pubsnumber"><!-- TODO: document ID --></biblioid>
     <title><!-- TODO: document title --></title>
     <pubdate></pubdate>
-    <date role="modified">2026-10-07</date>
     <releaseinfo><!-- TODO: version of the release this edition is delivered with --></releaseinfo>
     <edition><!-- TODO: edition number --></edition>
     <authorgroup>
@@ -32,7 +31,7 @@
       <!-- TODO: replace this entry with your document's first revision -->
       <revision>
         <revnumber>Draft 0.1 — Product Story 1</revnumber>
-        <date role="pubdate"></date>
+        <date>2026-12-26</date>
         <xi:include href="../07-contributions/01-people/joas/author.gen.xml"/>
         <revdescription>
           <simpara>Agents:</simpara>
@@ -60,16 +59,14 @@
          playbook's Writing chapter for the convention. The document-level
          epigraph is always Chinese; each top-level section then alternates
          language, starting with Japanese right after this one. The quoted
-         source must have a bibliography entry, cited here via <citation> and
-         included in the document's bibliography section. -->
+         source must have a bibliography entry, cited here via
+         <citation><biblioref/></citation> and included in the document's bibliography section. -->
     <attribution>
-      <personname>TODO: source person name</personname>
-      <citation>TODO: citation label</citation>
+      <!-- TODO: <citation><biblioref/></citation> to the source's bibliography entry -->
     </attribution>
     <simpara><!-- TODO: quote --></simpara>
   </epigraph>
   <section role="intro">
-    <!-- What we are building -->
     <title>Introduction</title>
     <epigraph xml:lang="ja">
       <!-- TODO: repeat this placeholder epigraph on every top-level section,
@@ -77,8 +74,7 @@
            added (this one is Japanese, being the first section after the
            Chinese document-level epigraph) -->
       <attribution>
-        <personname>TODO: source person name</personname>
-        <citation>TODO: citation label</citation>
+        <!-- TODO: <citation><biblioref/></citation> to the source's bibliography entry -->
       </attribution>
       <simpara><!-- TODO: short Japanese quote fitting this section's theme --></simpara>
     </epigraph>
@@ -89,10 +85,11 @@
     </simpara>
     <note role="playbooks">
       <title>Applied playbooks</title>
-      <bibliolist>
-        <!-- TODO: xi:include the shared bibliography entry for the playbook
-             chapter that governs this document type; at least one entry required.
-             Entries used here must not appear in the document's bibliography section. -->
+      <bibliolist role="expanded">
+        <!-- TODO: for the playbook chapter that governs this document type,
+             add <bibliomixed><biblioref linkend="..."/></bibliomixed>; at least
+             one is required. Its entry is included in the bibliography at the
+             end of this document, never in this list. -->
       </bibliolist>
     </note>
   </section>
@@ -107,8 +104,7 @@
            above, so this Chinese placeholder only holds if Feedback remains
            the second top-level section -->
       <attribution>
-        <personname>TODO: source person name</personname>
-        <citation>TODO: citation label</citation>
+        <!-- TODO: <citation><biblioref/></citation> to the source's bibliography entry -->
       </attribution>
       <simpara><!-- TODO: short Chinese quote fitting this section's theme (any period; a translation is also allowed, with its own bibliography entry) --></simpara>
     </epigraph>
@@ -120,11 +116,26 @@
     <xi:include href="../shared/glossary/engineering.xml"/>
     <xi:include href="../shared/glossary/game-design.xml"/>
   </glossary>
-  <!-- TODO: add a bibliography if needed, all entries taken from the shared bibliography directory -->
+  <!-- TODO: add the bibliography, which must hold the entry of every playbook chapter cited above
+       and every other source cited, all entries taken from the shared bibliography directory.
+       An entry goes in the one division that suits it best, in this order: the project's own
+       documents, the sources the text cites, and the sources of the epigraphs. A division needs at
+       least one entry, so leave out those that would be empty. -->
   <!--
   <bibliography>
     <title>References</title>
-    <xi:include href="../shared/bibliography/en/01.xml"/>
+    <bibliodiv>
+      <title>Project documents</title>
+      <xi:include href="../shared/bibliography/en/01.xml"/>
+    </bibliodiv>
+    <bibliodiv>
+      <title>Sources</title>
+      <xi:include href="../shared/bibliography/en/author-year.xml"/>
+    </bibliodiv>
+    <bibliodiv>
+      <title>Epigraphs</title>
+      <xi:include href="../shared/bibliography/zh/pinyin-author-year.xml"/>
+    </bibliodiv>
   </bibliography>
   -->
 </article>

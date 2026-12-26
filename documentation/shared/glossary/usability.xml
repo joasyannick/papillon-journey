@@ -15,13 +15,14 @@
       A <glossterm linkend="term-quality-attribute">quality attribute</glossterm> expressing the degree to which a system or software allows its users to achieve their goals effectively, efficiently, and with satisfaction.
     </simpara>
     <glossseealso otherterm="term-quality-attribute">Quality attribute</glossseealso>
+    <glossseealso otherterm="term-user-experience">User experience</glossseealso>
     <glossseealso otherterm="term-user-experience-design">User experience design</glossseealso>
   </glossdef>
 </glossentry>
 <!--
   # Changelog
 
-  ## Product Story 1 — 2026-10-07
+  ## Product Story 1 — 2026-11-01
 
   ### Authors
 
@@ -30,7 +31,7 @@
   ### Agents
 
   - Claude Code: Sonnet 5.5
-  - Codex: GPT-5.5
+  - Codex: GPT-6.1 Sol
 
   ### Added
 

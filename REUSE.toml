@@ -62,41 +62,85 @@ precedence = "override"
 SPDX-FileCopyrightText = "Yauheni Pakala"
 SPDX-License-Identifier = "MIT"
 
-# Jing (RELAX NG validator)
-# https://github.com/relaxng/jing-trang
+# XML Calabash (XProc processor), with the libraries it needs to run the
+# project's pipelines. Only the jars the pipelines actually load are kept,
+# each from Maven Central.
+# https://xmlcalabash.com/
+# The XML Calabash jar embeds SchXslt2 (Schematron to XSLT 3.0 transpiler),
+# https://codeberg.org/schxslt/schxslt2
 [[annotations]]
-path = "documentation/tools/jing/**"
-SPDX-FileCopyrightText = "Thai Open Source Software Center Ltd"
-SPDX-License-Identifier = "BSD-3-Clause"
+path = "documentation/tools/xmlcalabash/**/xmlcalabash-*.jar"
+SPDX-FileCopyrightText = ["Norm Tovey-Walsh", "David Maus"]
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "documentation/tools/xmlcalabash/**/app-*.jar"
+SPDX-FileCopyrightText = "Norm Tovey-Walsh"
+SPDX-License-Identifier = "MIT"
 
 # Saxon-HE (XSLT processor)
 # https://www.saxonica.com/
 [[annotations]]
-path = "documentation/tools/saxon/**/saxon*.jar"
+path = "documentation/tools/xmlcalabash/**/Saxon-HE-*.jar"
 SPDX-FileCopyrightText = "Saxonica Limited"
 SPDX-License-Identifier = "MPL-2.0"
 
-# Saxon dependencies
+# Jing (RELAX NG validator)
+# https://github.com/relaxng/jing-trang
 [[annotations]]
-path = "documentation/tools/saxon/**/jline-*.jar"
-SPDX-FileCopyrightText = "JLine contributors"
+path = "documentation/tools/xmlcalabash/**/jing-*.jar"
+SPDX-FileCopyrightText = "Thai Open Source Software Center Ltd"
 SPDX-License-Identifier = "BSD-3-Clause"
 
+# XML Calabash dependencies
 [[annotations]]
-path = "documentation/tools/saxon/**/xmlresolver-*.jar"
+path = "documentation/tools/xmlcalabash/**/xmlresolver-*.jar"
 SPDX-FileCopyrightText = "Norman Walsh"
 SPDX-License-Identifier = "Apache-2.0"
 
-# SchXslt2 (Schematron to XSLT 3.0 transpiler)
-# https://codeberg.org/schxslt/schxslt2
 [[annotations]]
-path = "documentation/tools/schematron/schxslt2/**"
-SPDX-FileCopyrightText = "David Maus"
+path = "documentation/tools/xmlcalabash/**/sinclude-*.jar"
+SPDX-FileCopyrightText = "Norman Walsh"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = "documentation/tools/xmlcalabash/**/xercesImpl-*.jar"
+SPDX-FileCopyrightText = "The Apache Software Foundation"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = "documentation/tools/xmlcalabash/**/httpcore5-*.jar"
+SPDX-FileCopyrightText = "The Apache Software Foundation"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = "documentation/tools/xmlcalabash/**/log4j-*.jar"
+SPDX-FileCopyrightText = "The Apache Software Foundation"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = "documentation/tools/xmlcalabash/**/kotlin-stdlib-*.jar"
+SPDX-FileCopyrightText = "JetBrains s.r.o. and Kotlin Programming Language contributors"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = "documentation/tools/xmlcalabash/**/slf4j-api-*.jar"
+SPDX-FileCopyrightText = "QOS.ch Sarl"
 SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "documentation/tools/xmlcalabash/**/logback-*.jar"
+SPDX-FileCopyrightText = "QOS.ch Sarl"
+SPDX-License-Identifier = "EPL-1.0 OR LGPL-2.1-only"
+
+[[annotations]]
+path = "documentation/tools/xmlcalabash/**/activation-*.jar"
+SPDX-FileCopyrightText = "Sun Microsystems, Inc."
+SPDX-License-Identifier = "CDDL-1.0"
 
 # # Changelog
 #
-# ## Product Story 1 — 2026-10-07
+# ## Product Story 1 — 2026-12-24
 #
 # ### Authors
 #

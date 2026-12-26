@@ -10,10 +10,10 @@
     xmlns="http://docbook.org/ns/docbook"
     version="5.1"
     xmlns:xlink="http://www.w3.org/1999/xlink">
-  <abbrev>FSFE 2024</abbrev>
-  <biblioid class="uri">https://reuse.software/spec-3.3/</biblioid>
+  <abbrev>FSFE</abbrev>
   <title>REUSE Specification</title>
-  <pubdate>2024-11-14</pubdate>
+  <bibliomisc role="type">webpage</bibliomisc>
+  <pubdate>2024</pubdate>
   <releaseinfo>3.3</releaseinfo>
   <date role="accessed">2026-07-16</date>
   <authorgroup>
@@ -28,7 +28,7 @@
 <!--
   # Changelog
 
-  ## Product Story 1 — 2026-10-07
+  ## Product Story 1 — 2026-12-26
 
   ### Authors
 

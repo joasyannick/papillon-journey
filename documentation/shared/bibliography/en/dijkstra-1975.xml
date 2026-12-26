@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Chrysalide Learning
+  SPDX-FileCopyrightText: 2026 Joas Yannick Kinouani
+  SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<biblioentry
+    xml:id="dijkstra-1975"
+    xml:lang="en"
+    xmlns="http://docbook.org/ns/docbook"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    version="5.1">
+  <abbrev>Dijkstra</abbrev>
+  <biblioset relation="article">
+    <title>Guarded Commands, Nondeterminacy and Formal Derivation of Programs</title>
+    <author>
+      <personname>
+        <surname>Dijkstra</surname>
+        <givenname>Edsger W.</givenname>
+      </personname>
+    </author>
+    <pagenums>453–457</pagenums>
+  </biblioset>
+  <biblioset relation="journal">
+    <title>Communications of the ACM</title>
+    <volumenum>18</volumenum>
+    <issuenum>8</issuenum>
+    <pubdate>1975</pubdate>
+  </biblioset>
+  <biblioid class="doi" xlink:href="https://doi.org/10.1145/360933.360975">10.1145/360933.360975</biblioid>
+</biblioentry>
+<!--
+  # Changelog
+
+  ## Product Story 1 — 2026-12-26
+
+  ### Authors
+
+  - Joas Yannick Kinouani
+
+  ### Agents
+
+  - Claude Code: Sonnet 5.5
+  - Codex: GPT-6.2 Sol
+
+  ### Added
+
+  - Made _Guarded Commands, Nondeterminacy and Formal Derivation of Programs_ citable.
+-->

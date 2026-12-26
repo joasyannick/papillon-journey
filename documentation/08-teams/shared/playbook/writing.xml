@@ -11,20 +11,18 @@
     xmlns:xi="http://www.w3.org/2001/XInclude">
   <info>
     <title>Writing</title>
-    <pubdate></pubdate>
-    <date role="modified">2026-10-07</date>
     <authorgroup>
       <xi:include href="../../../07-contributions/01-people/joas/author.gen.xml"/>
     </authorgroup>
     <revhistory>
       <revision>
         <revnumber>Draft 0.1 — Product Story 1</revnumber>
-        <date role="pubdate"></date>
+        <date>2026-12-26</date>
         <xi:include href="../../../07-contributions/01-people/joas/author.gen.xml"/>
         <revdescription>
           <simpara>Agents:</simpara>
           <itemizedlist>
-            <listitem><simpara>Claude Code: Sonnet 5.5</simpara></listitem>
+            <listitem><simpara>Claude Code: Sonnet 5.6</simpara></listitem>
             <listitem><simpara>Codex: GPT-5.6 Sol</simpara></listitem>
           </itemizedlist>
           <simpara>Added:</simpara>
@@ -68,6 +66,18 @@
     </listitem>
     <listitem>
       <simpara>
+        Write headings and titles in sentence case, as in <literal>Change control</literal>.
+        Proper names keep their capitals, and the titles of cited works keep those of their source.
+      </simpara>
+    </listitem>
+    <listitem>
+      <simpara>
+        In DocBook and Markdown files, use semantic line breaks: write one sentence per line, without wrapping it.
+        A change to one sentence then shows as a change to one line.
+      </simpara>
+    </listitem>
+    <listitem>
+      <simpara>
         Avoid contractions in running prose; they are acceptable in quoted speech, user stories, and narrative backstories.
       </simpara>
     </listitem>
@@ -76,7 +86,7 @@
     Every document opens with a short quote in its original language, given only in the original and left untranslated by design — the inaccessibility is intentional, prompting readers to attempt the translation themselves.
     A document's own epigraph is always in Chinese; from there, each top-level section alternates language, starting with Japanese.
     Articles carry one such <tag>epigraph</tag> at the document level and one on each top-level section.
-    Books carry one on each chapter (always Chinese) and one on each top-level section directly under a chapter (alternating from Japanese), but not on the book, preface, or part.
+    Books carry one on each chapter (always Chinese) and one on each top-level section directly under a chapter (alternating from Japanese), but not on the book or part.
     Narratives do not carry epigraphs.
   </simpara>
   <simpara>
@@ -84,45 +94,19 @@
     Texts originally written in another language may also be quoted, but only in Chinese or Japanese translation, and the translation itself must have its own bibliography entry, distinct from any entry for the original work.
   </simpara>
   <simpara>
-    A quoted source must have a bibliography entry in <filename>shared/bibliography/</filename>, referenced from the epigraph's <tag>attribution</tag> with a <tag>personname</tag> followed by a <tag>citation</tag>.
+    A quoted source must have a bibliography entry in <filename>shared/bibliography/</filename>, cited in the epigraph's <tag>attribution</tag> by one <tag>citation</tag> of one <tag>biblioref</tag>.
+    The stylesheet prints the author and then the title between the marks of the language, with no brackets and no date, as in <literal>老子《道德經》</literal> and <literal>福澤・小幡『学問のすゝめ』</literal>, and the title is the link to the entry.
+    A source with no author prints its title alone, and a part is named after what holds it, as in <literal>白居易《白氏文集》〈畫彌勒上生幀記〉</literal>.
     Chinese epigraphs use <literal>xml:lang="lzh-Hant"</literal> for Classical/Literary Chinese; modern Chinese uses <literal>xml:lang="zh-Hant"</literal> or <literal>xml:lang="zh-Hans"</literal> according to the script of the source material — a quote from a Simplified-script source keeps its Simplified characters rather than being converted to Traditional. Japanese epigraphs use <literal>xml:lang="ja"</literal> regardless of period or register.
   </simpara>
   <simpara>
-    Entries are grouped into a subfolder per source language: <filename>en/</filename> for the large majority of sources — English-language works, and this project's own documentation — and <filename>ja/</filename> or <filename>zh/</filename> for the classical or epigraph sources described below.
-    A <tag>bibliodiv</tag> that groups entries under a glossary topic, rather than being an entry itself, stays directly under <filename>shared/bibliography/</filename> instead of inside a language subfolder, since the entries it eventually collects may span more than one language.
+    A quotation keeps the exact words of the source, in the edition that has the bibliography entry, and the quotation marks promise it.
+    When the epigraph quotes only part of a saying, it closes the quotation at the end of a sentence, and the words that introduce the speaker, such as <literal>イエスが言った、</literal>, stay outside the marks, as they are in the source.
+    The marks come from a <tag>quote</tag> element, so that they follow the language of the epigraph.
+    The author is printed from the entry, so the <tag>attribution</tag> has no <tag>personname</tag>, which would say it twice, and the speaker of a quotation is named in its text.
+    The place of the quotation in a long source goes in the <tag>attribution</tag> after the <tag>citation</tag>, as plain text in the language of the epigraph and with its punctuation, as in <literal>語録18、150頁</literal>.
   </simpara>
   <simpara>
-    Bibliography entry files, and their <tag>xml:id</tag>, are named identically, using a scheme based on the kind of source:
-  </simpara>
-  <itemizedlist>
-    <listitem>
-      <simpara>
-        Classical or epigraph sources, kept under <filename>ja/</filename> or <filename>zh/</filename>, use a romanised transliteration of the title — pinyin with tone numbers for Chinese, rōmaji for Japanese — since authorship for such sources is often anonymous, pseudepigraphic, or disputed.
-      </simpara>
-    </listitem>
-    <listitem>
-      <simpara>
-        Individually authored modern sources use <literal>surname-year</literal> for one author, <literal>surname1-surname2-year</literal> for two, or <literal>surname1-et-al-year</literal> for three or more, all lowercase and hyphenated.
-      </simpara>
-    </listitem>
-    <listitem>
-      <simpara>
-        Organisational sources use <literal>orgabbreviation-year</literal> when the organisation has a recognised abbreviation, or <literal>orgname-year</literal> otherwise.
-      </simpara>
-    </listitem>
-    <listitem>
-      <simpara>
-        A disambiguating <literal>a</literal>, <literal>b</literal>, or <literal>c</literal> suffix is appended only once an actual collision occurs between two entries that would otherwise share the same identifier, never reserved in advance.
-      </simpara>
-    </listitem>
-  </itemizedlist>
-  <simpara>
-    When a source is nested inside a larger work, <tag>biblioset</tag>'s <literal>relation</literal> attribute names only an actual DocBook container element — <literal>article</literal>, <literal>book</literal>, <literal>chapter</literal>, or <literal>set</literal> — never an invented value such as <literal>journal</literal> or <literal>series</literal>. The finer bibliographic genre goes on <literal>role</literal> instead, for example <literal>role="essay"</literal>, <literal>role="collection"</literal>, or <literal>role="series"</literal>.
-  </simpara>
-  <simpara>
-    Between <literal>book</literal> and <literal>set</literal>, the deciding question is whether the container is a single physical or material unit. A bounded volume — even one gathering many pieces, such as an author's collected works — is a <literal>book</literal>. Several volumes cited as one work, as a multi-volume monograph would be, is a <literal>set</literal> with <literal>role="multi-volume"</literal>. An open-ended series of independently titled books under a shared imprint is a <literal>set</literal> with <literal>role="series"</literal>.
-  </simpara>
-  <simpara>
-    Every internal document — a source produced by this project itself, such as the vision or a playbook chapter — additionally sits inside a <literal>relation="set" role="documentation"</literal> <tag>biblioset</tag> titled <literal>Papillon Journey</literal>, shared across entries via <filename>shared/bibliography/en/papillon-journey.xml</filename>.
+    The files of the bibliography entries, their names, and their identifiers are described in the Documentation chapter.
   </simpara>
 </chapter>

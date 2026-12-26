@@ -11,15 +11,13 @@
     xmlns:xi="http://www.w3.org/2001/XInclude">
   <info>
     <title>Documentation</title>
-    <pubdate></pubdate>
-    <date role="modified">2026-10-07</date>
     <authorgroup>
       <xi:include href="../../../07-contributions/01-people/joas/author.gen.xml"/>
     </authorgroup>
     <revhistory>
       <revision>
         <revnumber>Draft 0.1 — Product Story 1</revnumber>
-        <date role="pubdate"></date>
+        <date>2026-12-26</date>
         <xi:include href="../../../07-contributions/01-people/joas/author.gen.xml"/>
         <revdescription>
           <simpara>Agents:</simpara>
@@ -44,20 +42,21 @@
   </epigraph>
   <note role="standards">
     <title>Applicable standards</title>
-    <bibliolist>
-      <bibliomixed role="expanded"><biblioref linkend="oasis-2016"/></bibliomixed>
-      <bibliomixed role="expanded"><biblioref linkend="w3c-2006"/></bibliomixed>
+    <bibliolist role="expanded">
+      <bibliomixed><biblioref linkend="oasis-2016"/></bibliomixed>
+      <bibliomixed><biblioref linkend="w3c-2006"/></bibliomixed>
     </bibliolist>
   </note>
   <note role="guidance">
     <title>Guiding references</title>
-    <bibliolist>
-      <bibliomixed role="expanded"><biblioref linkend="lacan-2024"/></bibliomixed>
+    <bibliolist role="expanded">
+      <bibliomixed><biblioref linkend="lacan-2024"/></bibliomixed>
     </bibliolist>
   </note>
   <simpara>
     Project documents are authored in DocBook 5.1.
-    Use <code>simpara</code> as the default paragraph element.
+    Use <code>simpara</code> as the paragraph element; a <code>para</code> is allowed only as the content of a <code>formalpara</code>, which the schema requires, and the rules in <filename>documentation/templates/conventions.sch</filename> report it anywhere else.
+    Write the surname of a person before the given names, in every language, as <code>surname</code> then <code>givenname</code>, so that the parts of a name read alike in an English, a Chinese and a Japanese entry; the same rules report the other order, and the stylesheets order the parts for the language of the entry.
     Indent with two spaces.
     Every file must end with a newline.
   </simpara>
@@ -87,7 +86,15 @@
         <term><filename>documentation/tools/</filename></term>
         <listitem>
           <simpara>
-            Toolchain (XSLT, schemas, and so on).
+            Toolchain (XProc, XSLT, schemas, and so on).
+          </simpara>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term><filename>documentation/build.xpl</filename> and <filename>documentation/schematron.xpl</filename></term>
+        <listitem>
+          <simpara>
+            Pipelines that check and render the project's documents.
           </simpara>
         </listitem>
       </varlistentry>
@@ -129,18 +136,19 @@
       Directory names without a numeric prefix are not encoded.
     </simpara>
     <simpara>
-      The numeral mapping follows the Milesian system: α = 1, β = 2, γ = 3, δ = 4, ε = 5, ϛ = 6, ζ = 7, η = 8, θ = 9, ι = 10, and so on.
+      The numeral mapping follows the Milesian system: α = 1, β = 2, γ = 3, δ = 4, ε = 5, ς = 6, ζ = 7, η = 8, θ = 9, ι = 10, and so on.
+      The final sigma ς stands for the archaic stigma ϛ, which an <tag>xml:id</tag> does not accept.
     </simpara>
     <simpara>
       Examples:
     </simpara>
     <variablelist>
       <varlistentry>
-        <term><literal>ϛε1β</literal></term>
+        <term><literal>ςε1β</literal></term>
         <listitem>
           <simpara>
             <filename>documentation/06-change-control/05-stories/1-product-vision/02-evaluation/</filename>
-            — prefixes 06, 05, and 02 encode as ϛ, ε, and β; the narrative ID 1 is kept as 1.
+            — prefixes 06, 05, and 02 encode as ς, ε, and β; the narrative ID 1 is kept as 1.
           </simpara>
         </listitem>
       </varlistentry>
@@ -188,8 +196,299 @@
       A document's bibliography must contain only entries cited in the document body.
     </simpara>
     <simpara>
-      Because each entry carries an <tag>xml:id</tag> that must be unique within a document, a book includes every entry exactly once, in its bibliography, grouped in divisions.
-      Chapters that need an entry in their own notes point to it with a <tag>biblioref</tag> wrapped in a <tag>bibliomixed</tag>, rather than including the entry file again.
+      The entries live in <filename>documentation/shared/bibliography/</filename>, one file for each entry, in a subfolder for the language of the source: <filename>en/</filename> for the large majority of sources and for the project's own documents, and <filename>ja/</filename> or <filename>zh/</filename> for Chinese and Japanese sources, which are the ones that epigraphs quote.
+    </simpara>
+    <simpara>
+      A bibliography is divided in three, in this order, and an entry goes in the one division that suits it best, so that it appears once.
+      <literal>Project documents</literal> holds the entries of the project's own documents, <literal>Sources</literal> holds the other entries that the text cites, and <literal>Epigraphs</literal> holds the entries that only epigraphs cite, so an entry that an epigraph and the text both cite belongs to <literal>Sources</literal>.
+      A <tag>bibliodiv</tag> needs at least one entry, so a document leaves out the divisions it does not need yet, and the templates keep all three in a comment for the document to uncomment.
+      A document may add divisions of its own, which are more specific, as the playbook does with its standards, and an entry goes in the more specific division when it suits it better.
+    </simpara>
+    <simpara>
+      The file of an entry is named after its identifier, and the identifier spells what the reader sees in the running text, so that a reference leads to its file without a search.
+      A label shows the authors and then the date, and the identifier is those two things in lowercase ASCII, with hyphens:
+    </simpara>
+    <itemizedlist>
+      <listitem>
+        <simpara>
+          An English source with one author is <literal>surname-year</literal>, with two <literal>surname1-surname2-year</literal>, and with three or more <literal>surname1-et-al-year</literal>, as in <literal>ohearn-2018</literal>.
+          An organisation is <literal>abbreviation-year</literal> when it has a recognised abbreviation and <literal>name-year</literal> otherwise.
+        </simpara>
+      </listitem>
+      <listitem>
+        <simpara>
+          A Chinese source shows the full names of its authors, so its identifier is their pinyin with the tone digits, syllable by syllable, and then the year, as in <literal>bai2-ju1-yi4-840</literal>.
+          A syllable always starts with a letter, so the year, which has no leading zero as in the label, cannot be mistaken for one.
+        </simpara>
+      </listitem>
+      <listitem>
+        <simpara>
+          A Japanese source shows the surnames of its authors, so its identifier is their rōmaji in the Hepburn system, without macrons, and then the year, as in <literal>fukuzawa-obata-1872</literal>.
+        </simpara>
+      </listitem>
+      <listitem>
+        <simpara>
+          A source with no author has its title as its abbrev, and its identifier is the title romanised in the same way, as in <literal>tomasu-ni-yoru-fukuinsho-1994</literal>.
+          A source with no known year has the period in its place, as in <literal>lao3-zi3-zhan4-guo2</literal>, and the period is left out when the year is known.
+        </simpara>
+      </listitem>
+      <listitem>
+        <simpara>
+          Two entries that would share an identifier take a letter after the year, <literal>a</literal>, <literal>b</literal>, then <literal>c</literal>, only when the collision actually happens, and the same letter goes in the suffix of the label described below.
+        </simpara>
+      </listitem>
+      <listitem>
+        <simpara>
+          A project document, which is an entry in the <literal>project</literal> set of the project, is the exception: its file is named after its path in the documentation tree, as <filename>02-02-vision.xml</filename>, and its identifier is that path in Greek numerals, as described under document identifiers, which is also its abbrev.
+        </simpara>
+      </listitem>
+    </itemizedlist>
+    <simpara>
+      Because each entry carries an <tag>xml:id</tag> that must be unique within a document, a document includes every entry exactly once, in its bibliography, grouped in divisions, and that includes the playbooks that it applies.
+      Chapters that need an entry in their own notes point to it with a <tag>biblioref</tag> wrapped in a <tag>bibliomixed</tag>, inside a <tag>bibliolist</tag> whose <tag class="attribute">role</tag> is <literal>expanded</literal>, rather than including the entry file again.
+      A <tag>bibliolist</tag> therefore always has the role <literal>expanded</literal> and never holds an entry itself.
+      DocBook lets a <tag>bibliolist</tag> hold the entries, so this is a narrower use of the element than the schema allows, and the role says so in the source, where a reader or another tool can see it without knowing our rules; the stylesheets also match it to print each reference in full.
+      That wrapper is the only use of <tag>bibliomixed</tag>: the entries of a bibliography are always <tag>biblioentry</tag> elements.
+      The role is what asks the stylesheets to print the full reference of each entry the wrappers point to, so a wrapper in a list without it is left unrendered and rejected by the Schematron rules.
+    </simpara>
+    <simpara>
+      Cite a source with a <tag>biblioref</tag> whose <tag class="attribute">linkend</tag> is the <tag>xml:id</tag> of its entry, so that a mistyped identifier is caught by validation instead of silently rendering as plain text.
+      Wrap one or more references in a <tag>citation</tag> to render them as a single bracketed group, separated by semicolons, and leave the punctuation of the surrounding sentence outside it.
+      The stylesheets own the brackets and the separator, so changing them is a one-line edit and never a search through the sources.
+      A <tag>biblioref</tag> always sits inside a <tag>citation</tag>, or inside the <tag>bibliomixed</tag> of an expanded list, so that the stylesheets decide how every reference reads.
+      An epigraph cites its source the same way, with a <tag>citation</tag> in its attribution.
+    </simpara>
+    <programlisting language="xml">&lt;citation&gt;&lt;biblioref linkend="floyd-1967"/&gt;&lt;biblioref linkend="hoare-1969"/&gt;&lt;/citation&gt;</programlisting>
+    <simpara>
+      renders as <literal>[Floyd 1967; Hoare 1969]</literal>.
+    </simpara>
+    <simpara>
+      The label readers see is built from two parts of the entry: its <tag>abbrev</tag>, which holds the authors, and its date.
+      The <tag>abbrev</tag> carries no year and no comma, and it takes one of these forms:
+    </simpara>
+    <variablelist>
+      <varlistentry>
+        <term><literal>Surname</literal></term>
+        <listitem>
+          <simpara>One author, whose label is <literal>Floyd 1967</literal>.</simpara>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term><literal>Surname1 and Surname2</literal></term>
+        <listitem>
+          <simpara>Two authors.</simpara>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term><literal>Surname et al.</literal></term>
+        <listitem>
+          <simpara>Three or more authors, whose label is <literal>Woodcock et al. 2009</literal>.</simpara>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term><literal>Organisation</literal></term>
+        <listitem>
+          <simpara>An organisation as author, whose label is <literal>OASIS 2016</literal>.</simpara>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term><literal>福澤・小幡</literal></term>
+        <listitem>
+          <simpara>A Japanese label shows the surnames, as the Japanese practice does, and a Chinese label shows the full names, as GB/T 7714 does, such as <literal>白居易</literal>.
+          Two authors are joined by <literal>・</literal> in Japanese and by <literal>、</literal> in Chinese.
+          Three or more authors give the first name followed by <literal>等</literal> in Chinese or <literal>他</literal> in Japanese, with no space.
+          A work with no author takes its title.</simpara>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term><literal>Organisation reference:Year</literal></term>
+        <listitem>
+          <simpara>A standard that carries a reference, as in <literal>ISO 8601-1:2019</literal>, is the only entry whose <tag>abbrev</tag> holds the year, because the reference does.</simpara>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+    <simpara>
+      The date of the label is the first <tag>pubdate</tag> of the entry, which is a year of four digits, as in <literal>1973</literal>, and nothing more, so the stylesheet has nothing to extract.
+      A year before 1000 has a zero in front, as <literal>0840</literal>, and the label shows <literal>840</literal>.
+      The month and the day of a publication are not recorded.
+      A work whose year is unknown has no <tag>pubdate</tag>, and its label ends in the term of its language for an unknown date, as <literal>n.d.</literal> in English, <literal>不詳</literal> in traditional Chinese and Japanese, and <literal>不详</literal> in simplified Chinese.
+      Writing the year once means that the citations and the list can never disagree.
+    </simpara>
+    <simpara>
+      A work of Chinese or Japanese tradition may add its period in a <tag>date</tag> whose <tag class="attribute">role</tag> is <literal>period</literal>: a dynasty, as in <literal>唐</literal>, or an era with its year, as in <literal>明治5年</literal> and <literal>開元20年</literal>, written with Arabic numerals and <literal>元</literal> for a first year.
+      The label shows the Gregorian year first and the period after it in parentheses, with no space, as in <literal>1872(明治5年)</literal> and <literal>不詳(戰國)</literal>, so that the label is still read as one date.
+      The brackets, parentheses, and punctuation of citations and of the list are ASCII in every language, because the documents are written in English.
+      Before 1873 the calendars of China and Japan began their year at a different time, so convert the date of the source and not its year number.
+    </simpara>
+    <simpara>
+      When two entries share their authors, their period, and their year, each takes a suffix: a <tag>biblioid</tag> whose <tag class="attribute">class</tag> is <literal>other</literal> and whose <tag class="attribute">otherclass</tag> is <literal>suffix</literal>, holding one lowercase letter that follows the year, as in <literal>Hoare 1969a</literal> and <literal>Hoare 1969b</literal>.
+      The letters follow the order of the titles, as in Chicago, and the order of the titles is the order of their language, with pinyin for Chinese and the order of reading for Japanese, so the writer sets it and the Schematron rules check only that each letter is there and none is repeated.
+    </simpara>
+    <simpara>
+      Project documents are cited by their identifier, as in <literal>γ</literal>, and the identifier is also the <tag>xml:id</tag> of the entry.
+      A chapter takes the identifier of its book followed by its own title, as in <literal>ββ: Defining a vision</literal>, and its <tag>xml:id</tag> adds a short name to the book's identifier, as in <literal>ββ-vision</literal>.
+    </simpara>
+    <simpara>
+      The stylesheets render the bibliography, so an entry records what the source says and never how it is punctuated.
+      The Chicago author-date style is the default of the stylesheets.
+      An entry opens with its author and year, which is what a citation such as <literal>[Hoare 1969]</literal> points to, and a project document opens with its identifier instead.
+      Italics mark what stands alone or holds other works: a book, a report, a web page, proceedings, a journal.
+      The title of a part, an article or a chapter, is in roman and has no quotation marks, as in the American Psychological Association style, where Chicago uses quotation marks, and the title of what contains it is in italics.
+      A container follows the word <literal>In</literal>, except a journal, whose title in italics already follows the title of the article in roman.
+      A subtitle is in italics too, and a period in roman separates it from the title, where the source may print a colon.
+      A list of more than four authors or editors stops at three names and <literal>et al.</literal>, where Chicago allows ten and then shortens to seven.
+      A translator is the one credit that is shown, and it follows the title as in <literal>Translated by Anna Schmidt</literal>, with the same limits on the list of names; any other credit, such as a designer, is left out.
+    </simpara>
+    <simpara>
+      The language of an entry chooses how it is rendered, so every <tag>biblioentry</tag> declares its own <tag class="attribute">xml:lang</tag>.
+      The file <filename>documentation/templates/terms.xml</filename> has a row for each language that the stylesheets render, and a row gives two things: the style of the entry, which is <literal>western</literal> for the Chicago style or <literal>cjk</literal> for the style of GB/T 7714 below, and the terms of the language, such as <literal>et al.</literal>, <literal>n.d.</literal>, and the words for an editor, a translator, or the date of consultation.
+      The language of the source decides the terms, even in an English document, as a Japanese entry says <literal>訳</literal> and not <emphasis>translated by</emphasis>.
+      A row covers its own language and the variants of a region, so <literal>en</literal> covers <literal>en-GB</literal> and <literal>en-US</literal>, but it covers no other extension of the tag.
+      Chinese has a row for each script, because the script changes some of the terms: <literal>zh-Hans</literal> and <literal>lzh-Hans</literal> share one, for simplified characters, and <literal>zh-Hant</literal> and <literal>lzh-Hant</literal> share the other, for traditional characters, where <literal>lzh</literal> is literary Chinese, the written style of the classics.
+      A bare <literal>zh</literal> or <literal>lzh</literal> has no row, so a Chinese entry must say its script.
+      The rows today are English, Japanese, and Chinese in both scripts.
+    </simpara>
+    <simpara>
+      A language without a row is not rendered, and the Schematron rules and the stylesheets both stop with a message that names it, rather than let the entry print with the wrong terms.
+      To add a language, copy the row of a language with the same style into <filename>terms.xml</filename> and translate its terms.
+      The file lists the terms of each style, which are the ones that its renderer asks for and nothing else, and a row translates all of them, so that any entry in its language can be rendered.
+    </simpara>
+    <simpara>
+      Entries in Chinese and Japanese follow GB/T 7714, the Chinese standard, for both languages, which their rows say with the style <literal>cjk</literal>.
+      Neither language has italics, and the quotation marks differ from one to the other, so a letter in square brackets after the title says what kind of work it is, as <literal>[M]</literal> for a book, <literal>[J]</literal> for a journal article, and <literal>[C]</literal> for a paper in proceedings, with <literal>/OL</literal> added when the work is read online.
+      The letter comes from the kind of the work, which the entry states as described below: a work has the letter of its own kind, and a part, such as an article or a chapter, has the letter of what contains it.
+      A part of a book or of proceedings is followed by <literal>//</literal> and the title of the whole.
+      An entry opens with its authors, or with its title when it has none, and it has no label of its own.
+      The name of an author goes in a <tag>surname</tag> and a <tag>givenname</tag>, as in a Western entry, and the entry prints them as the surname and the given name with nothing between them; a single name, such as <literal>老子</literal>, is written as plain text.
+      The authors follow the limits of English and stop with <literal>等</literal> in Chinese or <literal>他</literal> in Japanese.
+      A translator, which is the one credit that is shown here too, follows the title with the term of its language, as <literal>荒井献訳</literal> in Japanese, <literal>荒井獻, 譯</literal> in traditional Chinese, and <literal>荒井献, 译</literal> in simplified Chinese, and any other credit is left out.
+      An editor takes <literal>編</literal> or <literal>编</literal> in the same way.
+      The publisher is preceded by its city when the entry has one, then the date of the label, and the date of consultation follows in square brackets.
+      The punctuation is the one of GB/T 7714, made of ASCII characters.
+      Two choices differ from the standard: the Japanese entries use its letters, where the Japanese standard SIST 02 marks titles with 『』 and 「」, and the limit of four authors is ours, since GB/T 7714 stops after three, in its 2015 edition and in the style packages written for its 2025 edition.
+      The letters <literal>M</literal>, <literal>J</literal>, and <literal>C</literal> and the <literal>/OL</literal> mark of an online work are the same in the 2015 and the 2025 editions, which renames <literal>M</literal> from <emphasis>ordinary book</emphasis> to <emphasis>book</emphasis> and adds <literal>PP</literal> for a preprint and <literal>DS</literal> for a dataset.
+      A writer never types a letter.
+      The file <filename>terms.xml</filename> maps each kind of document to its letter, and a kind is added there when an entry needs it, so that a preprint or a dataset becomes possible by adding <literal>preprint</literal> with <literal>PP</literal>.
+    </simpara>
+    <simpara>
+      An entry describes the work that is cited, then where it appears, and it says what kind of work each part is.
+      The work goes in a <tag>biblioset</tag> whose <tag class="attribute">relation</tag> is its kind: <literal>article</literal> or <literal>chapter</literal> for a part, or a kind of document such as <literal>book</literal>.
+      What holds a part goes in the <tag>biblioset</tag> that follows it, whose <tag class="attribute">relation</tag> is <literal>journal</literal>, <literal>proceedings</literal>, or <literal>book</literal>, and the stylesheets print <literal>In</literal> before it.
+      A work that is not a part has no container, and neither has a part of a project document, which the project holds.
+      The work and what contains it form the chain of the entry, which has at most two sets, and the part comes first.
+      A series or the project set is a group, which says where the work is published or filed and contains nothing, so a group has the relation <literal>series</literal> or <literal>project</literal>, comes after the chain, and appears once at most.
+      The stylesheets find the chain by taking the sets whose relation is not a group, in the order of the file, so the order matters, and the Schematron rules report a group that comes before a set of the chain.
+      A <tag>biblioset</tag> has no <tag class="attribute">role</tag>, since its relation already says what it is.
+      An entry without sets states its kind in one <tag>bibliomisc</tag> whose <tag class="attribute">role</tag> is <literal>type</literal>, directly under the entry, and an entry with sets has none.
+      The kinds are a closed list in <filename>terms.xml</filename>: <literal>book</literal>, <literal>journal</literal>, <literal>proceedings</literal>, <literal>standard</literal>, <literal>report</literal>, <literal>webpage</literal>, and <literal>other</literal> for a kind with no name of its own, with the parts <literal>article</literal> and <literal>chapter</literal> and the groups <literal>series</literal> and <literal>project</literal>.
+      The western style does not print the kind, so a manuscript or a discussion paper is recognised by its report number, its institution, and its address and not by a description.
+      The Chinese and Japanese styles print the letter of the kind.
+      The <tag>abbrev</tag> is the first child, and a DOI is a <tag>biblioid</tag> whose <tag class="attribute">class</tag> is <literal>doi</literal>.
+      Each kind of source has its own shape:
+    </simpara>
+    <variablelist>
+      <varlistentry>
+        <term>Journal article</term>
+        <listitem>
+          <simpara>
+            An <literal>article</literal> set with the title and the authors, and a <literal>journal</literal> set with the journal's title, volume, issue, and year.
+            Give the number of the article or its pages whenever the journal has them, the pages in a <tag>pagenums</tag> and the number, as in <literal>Article 19</literal>, in a <tag>bibliomisc</tag> of the article set; a journal may give both.
+          </simpara>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term>Paper or chapter</term>
+        <listitem>
+          <simpara>
+            A <literal>chapter</literal> set with the title and the authors, a <literal>proceedings</literal> set or a plain <literal>book</literal> set with the volume's title, editors, year, and publisher, and, when the volume belongs to a series, a <literal>series</literal> set with its title and volume number.
+            The pages go in a <tag>pagenums</tag> of any of these sets.
+          </simpara>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term>Book</term>
+        <listitem>
+          <simpara>
+            A <literal>book</literal> set with an ISBN, the title and subtitle, the authors, the year, and the publisher with the city in its <tag>address</tag>.
+          </simpara>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term>Manuscript or report</term>
+        <listitem>
+          <simpara>
+            No sets: the title, the authors, the year, and the kind, <literal>report</literal> for a report or a discussion paper and <literal>other</literal> for a manuscript.
+            A report number goes in a <tag>biblioid</tag> of class <literal>pubsnumber</literal>, the institution in an <tag>org</tag>, and the year in the <tag>pubdate</tag>.
+          </simpara>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term>Web page</term>
+        <listitem>
+          <simpara>
+            No sets: the title, the kind <literal>webpage</literal>, the author or organisation, the year, the version in a <tag>releaseinfo</tag>, the date of consultation in a <tag>date</tag> whose <tag class="attribute">role</tag> is <literal>accessed</literal>, written as an ISO date such as <literal>2026-07-16</literal> and printed as it is, and the address as described below.
+          </simpara>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term>Standard or specification</term>
+        <listitem>
+          <simpara>
+            No sets: the title and subtitle, the kind <literal>standard</literal>, the issuing organisation in an <tag>orgname</tag>, the year, and its reference in a <tag>biblioid</tag> whose <tag class="attribute">class</tag> is <literal>other</literal> and whose <tag class="attribute">otherclass</tag> is <literal>standard</literal>.
+            A standard that is read online has its address as described below.
+          </simpara>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term>Project document</term>
+        <listitem>
+          <simpara>
+            Written once, in <filename>documentation/shared/bibliography/en/</filename>, after the existing project documents, with its release name in a <tag>releaseinfo</tag> and its copyright notice included from <filename>documentation/shared/notices/</filename>, from which the list takes the year.
+          </simpara>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+    <simpara>
+      An entry says where to find its source once.
+      A work that has a DOI gives it in a <tag>biblioid</tag> of class <literal>doi</literal>, and prefers it to any other address, since a DOI does not change.
+      Any other source gives its address in a <tag>bibliosource</tag> of class <literal>uri</literal> that holds one <tag>link</tag>, and the entry prints the address of the link and not its text, as Chicago does.
+      An entry has a DOI or a <tag>bibliosource</tag>, never both, and never a <tag>biblioid</tag> of class <literal>uri</literal> or a <tag>bibliomisc</tag> that holds a link, which the stylesheets would not print.
+      An address can move or disappear, so the <tag>bibliosource</tag> needs the date when it was last seen, in a <tag>date</tag> whose role is <literal>accessed</literal> next to it, which a DOI does not need.
+    </simpara>
+    <simpara>
+      Two things stay with the writer, because the stylesheet cannot do them reliably and the right answer depends on the language.
+      The first is the capitalisation of titles: write each title exactly as the source prints it, with its own capitals, so that an entry matches the real document, and the stylesheet never changes the case of a title.
+      Put what follows the colon of a title in the <tag>subtitle</tag> of the entry, as in <literal>Assertions</literal> and <literal>A Personal Perspective</literal>, and the stylesheet joins the two with a period.
+      Leave a title whole when it does not divide at a colon, as with an edition in parentheses or a dash the publisher chose, as in <literal>Date and time — Representations for information interchange</literal>.
+      Leave out a promotional line that the publisher prints on the cover without making it part of the title.
+      Titles in one list may therefore differ in style, as the sources themselves do.
+      The second is the order of the entries.
+      The stylesheet does not sort, so the order in the source is the order on the page: within each division, list the entries alphabetically by their <tag>abbrev</tag>, Chinese entries in pinyin order and Japanese entries in the order of the reading of the name, and project documents by identifier.
+    </simpara>
+    <simpara>
+      The Schematron rules in <filename>documentation/templates/citations.sch</filename> check what the schema cannot:
+      that every <tag>biblioentry</tag> declares a language that has a row in <filename>terms.xml</filename>;
+      that every <tag>citation</tag> wraps only <tag>biblioref</tag> elements, so a citation typed as text, such as the old <literal>Floyd, 1967</literal> form, is reported;
+      that every <tag>biblioref</tag> is inside a <tag>citation</tag> or a <tag>bibliomixed</tag>, points to a <tag>biblioentry</tag>, and that this entry has an <tag>abbrev</tag> to show;
+      that every <tag>bibliolist</tag> has the role <literal>expanded</literal> and holds no <tag>biblioentry</tag>, and that a <tag>bibliomixed</tag> appears only as the wrapper of a single <tag>biblioref</tag> in such a list;
+      that every <tag>abbrev</tag> follows one of the forms above;
+      that the identifier of every entry, other than a project document, is the name of its file without the extension;
+      that every <tag>pubdate</tag> is a year of four digits and every date of consultation is an ISO date;
+      that an entry has one <tag>bibliosource</tag> of class <literal>uri</literal> with one link and a date of consultation, or a DOI, but not both, and no <tag>biblioid</tag> of class <literal>uri</literal>;
+      that entries sharing their authors and their year carry suffixes, which are single letters and are not repeated;
+      that the divisions <literal>Project documents</literal>, <literal>Sources</literal>, and <literal>Epigraphs</literal> come in this order and hold only the entries that belong to them;
+      that the sets of an entry form a chain of a work or of a part followed by its container, with the groups after it, and that only a project document has a part without a container;
+      and that the relation of every <tag>biblioset</tag> is a kind listed in <filename>terms.xml</filename> and the set has no role, and that an entry without sets states one such kind in a <tag>bibliomisc</tag> whose role is <literal>type</literal>, which an entry with sets does not.
+      The build described in the toolchain chapter applies them to the vision and the playbook, and any other document can be checked on its own, which prints nothing when the document passes:
+    </simpara>
+    <programlisting>java -cp "documentation/tools/xmlcalabash/3.1.4/*" com.xmlcalabash.app.Main \
+  documentation/schematron.xpl \
+  schema=documentation/templates/citations.sch \
+  document=documentation/<replaceable>path/to/document.xml</replaceable></programlisting>
+    <simpara>
+      The attribution of an epigraph prints its source in the way of Chinese and Japanese: the author, then the title between the marks of the language, with no brackets and no date.
+      The marks are two terms of the rows of <filename>terms.xml</filename> in the cjk style, one for a book or for what holds a part and one for a part: <literal>『…』</literal> and <literal>「…」</literal> in Japanese, and <literal>《…》</literal> and <literal>〈…〉</literal> in Chinese, where simplified Chinese follows the traditional marks.
+      The Schematron rules require an epigraph that has text to be in a language of the cjk style, and its attribution to hold one citation of one entry in that style, and nothing else but text, with no <tag>personname</tag>.
     </simpara>
   </section>
   <section>
@@ -200,6 +499,17 @@
     <simpara>
       Generated files use <literal>.gen</literal> immediately before the filename extension and remain beside their source file.
       Each generated file must identify its source and generator, state that it must not be edited directly, and omit a manually maintained changelog.
+    </simpara>
+  </section>
+  <section>
+    <title>Schemas</title>
+    <epigraph xml:lang="ja">
+      <simpara><!-- TODO: add a Japanese epigraph with attribution and bibliography entry --></simpara>
+    </epigraph>
+    <simpara>
+      Names defined by project schemas — elements, attributes, and enumeration values — are lowercase and hyphenated, as in <literal>responsible-team</literal>, <literal>what-if</literal>, and <literal>true-story</literal>.
+      Type names in XSD files use PascalCase, as in <literal>WebTvType</literal>.
+      Names borrowed from a standard, such as DocBook or XML Schema, keep their own spelling.
     </simpara>
   </section>
 </chapter>

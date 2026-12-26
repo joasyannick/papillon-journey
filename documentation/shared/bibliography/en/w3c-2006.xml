@@ -10,20 +10,20 @@
     xmlns="http://docbook.org/ns/docbook"
     version="5.1"
     xmlns:xlink="http://www.w3.org/1999/xlink">
-  <abbrev>W3C 2006</abbrev>
-  <title>XML Inclusions (XInclude) Version 1.0</title>
-  <subtitle>Second Edition</subtitle>
-  <pubdate>2006-11-15</pubdate>
+  <abbrev>W3C</abbrev>
+  <title>XML Inclusions (XInclude) Version 1.0 (Second Edition)</title>
+  <bibliomisc role="type">standard</bibliomisc>
+  <pubdate>2006</pubdate>
   <orgname>World Wide Web Consortium</orgname>
-  <biblioid class="uri">https://www.w3.org/TR/xinclude/</biblioid>
-  <bibliomisc>
+  <date role="accessed">2026-12-26</date>
+  <bibliosource class="uri">
     <link xlink:href="https://www.w3.org/TR/xinclude/">W3C Recommendation</link>
-  </bibliomisc>
+  </bibliosource>
 </biblioentry>
 <!--
   # Changelog
 
-  ## Product Story 1 — 2026-10-07
+  ## Product Story 1 — 2026-12-26
 
   ### Authors
 

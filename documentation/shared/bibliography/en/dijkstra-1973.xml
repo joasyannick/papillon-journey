@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Chrysalide Learning
+  SPDX-FileCopyrightText: 2026 Joas Yannick Kinouani
+  SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<biblioentry
+    xml:id="dijkstra-1973"
+    xml:lang="en"
+    xmlns="http://docbook.org/ns/docbook"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    version="5.1">
+  <abbrev>Dijkstra</abbrev>
+  <title>Sequencing primitives revisited</title>
+  <author>
+    <personname>
+      <surname>Dijkstra</surname>
+      <givenname>Edsger W.</givenname>
+    </personname>
+  </author>
+  <bibliomisc role="type">other</bibliomisc>
+  <biblioid class="pubsnumber">EWD 398</biblioid>
+  <pubdate>1973</pubdate>
+  <date role="accessed">2026-12-26</date>
+  <bibliosource class="uri">
+    <link xlink:href="https://www.cs.utexas.edu/~EWD/transcriptions/EWD03xx/EWD398.html">E.W. Dijkstra Archive</link>
+  </bibliosource>
+</biblioentry>
+<!--
+  # Changelog
+
+  ## Product Story 1 — 2026-12-26
+
+  ### Authors
+
+  - Joas Yannick Kinouani
+
+  ### Agents
+
+  - Claude Code: Sonnet 5.5
+  - Codex: GPT-6.2 Sol
+
+  ### Added
+
+  - Made _Sequencing primitives revisited_ citable.
+-->

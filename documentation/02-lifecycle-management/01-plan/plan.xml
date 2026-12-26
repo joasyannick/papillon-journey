@@ -13,7 +13,6 @@
     <biblioid class="pubsnumber">βα</biblioid>
     <title>Lifecycle management plan</title>
     <pubdate></pubdate>
-    <date role="modified">2026-10-07</date>
     <releaseinfo>Éclosion 0.1.0</releaseinfo>
     <edition>0.1</edition>
     <authorgroup>
@@ -30,12 +29,12 @@
     <revhistory>
       <revision>
         <revnumber>Draft 0.1 — Product Story 1</revnumber>
-        <date role="pubdate"></date>
+        <date>2026-12-26</date>
         <xi:include href="../../07-contributions/01-people/joas/author.gen.xml"/>
         <revdescription>
           <simpara>Agents:</simpara>
           <itemizedlist>
-            <listitem><simpara>Claude Code: Sonnet 5.5</simpara></listitem>
+            <listitem><simpara>Claude Code: Sonnet 5.6</simpara></listitem>
             <listitem><simpara>Codex: GPT-5.6 Sol</simpara></listitem>
           </itemizedlist>
           <simpara>Added:</simpara>
@@ -51,12 +50,15 @@
       </revision>
     </revhistory>
   </info>
-  <preface>
+  <chapter role="intro">
     <title>Introduction</title>
+    <epigraph>
+      <simpara><!-- TODO: add a Chinese epigraph with attribution and bibliography entry --></simpara>
+    </epigraph>
     <xi:include href="../../shared/products/papillon-journey.xml"/>
     <xi:include href="../../shared/products/chrysal-studio.xml"/>
     <simpara><!-- TODO: describe the purpose and scope of this plan --></simpara>
-  </preface>
+  </chapter>
   <xi:include href="../../08-teams/shared/plan.xml"/>
   <xi:include href="../../08-teams/01-product/plan.xml"/>
   <xi:include href="../../08-teams/02-project/plan.xml"/>
@@ -64,15 +66,44 @@
   <xi:include href="../../08-teams/04-art/plan.xml"/>
   <xi:include href="../../08-teams/05-specification/plan.xml"/>
   <xi:include href="../../08-teams/06-development/plan.xml"/>
-  <xi:include href="../../08-teams/07-devops/plan.xml"/>
-  <xi:include href="../../08-teams/08-verification/plan.xml"/>
+  <xi:include href="../../08-teams/07-verification/plan.xml"/>
+  <xi:include href="../../08-teams/08-devops/plan.xml"/>
   <xi:include href="../../08-teams/09-validation/plan.xml"/>
   <xi:include href="../../08-teams/10-quality/plan.xml"/>
   <xi:include href="../../08-teams/11-security/plan.xml"/>
   <xi:include href="../../08-teams/12-legal/plan.xml"/>
+  <chapter role="outro">
+    <title>Feedback</title>
+    <epigraph>
+      <simpara><!-- TODO: add a Chinese epigraph with attribution and bibliography entry --></simpara>
+    </epigraph>
+    <simpara><!-- TODO --></simpara>
+  </chapter>
   <glossary>
     <title>Glossary</title>
     <xi:include href="../../shared/glossary/engineering.xml"/>
     <xi:include href="../../shared/glossary/game-design.xml"/>
   </glossary>
+  <!-- TODO: add the bibliography, which must hold the entry of every playbook chapter cited above
+       and every other source cited, all entries taken from the shared bibliography directory.
+       An entry goes in the one division that suits it best, in this order: the project's own
+       documents, the sources the text cites, and the sources of the epigraphs. A division needs at
+       least one entry, so leave out those that would be empty. -->
+  <!--
+  <bibliography>
+    <title>References</title>
+    <bibliodiv>
+      <title>Project documents</title>
+      <xi:include href="../../shared/bibliography/en/01.xml"/>
+    </bibliodiv>
+    <bibliodiv>
+      <title>Sources</title>
+      <xi:include href="../../shared/bibliography/en/author-year.xml"/>
+    </bibliodiv>
+    <bibliodiv>
+      <title>Epigraphs</title>
+      <xi:include href="../../shared/bibliography/zh/pinyin-author-year.xml"/>
+    </bibliodiv>
+  </bibliography>
+  -->
 </book>

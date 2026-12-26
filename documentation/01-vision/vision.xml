@@ -13,7 +13,6 @@
     <biblioid class="pubsnumber">α</biblioid>
     <title>The <foreignphrase xml:lang="fr-FR">papillon</foreignphrase> journey ahead</title>
     <pubdate></pubdate>
-    <date role="modified">2026-10-07</date>
     <releaseinfo>Éclosion 0.1.0</releaseinfo>
     <edition>0.1</edition>
     <authorgroup>
@@ -30,13 +29,13 @@
     <revhistory>
       <revision>
         <revnumber>Draft 0.1 — Product Story 1</revnumber>
-        <date role="pubdate"></date>
+        <date>2026-12-26</date>
         <xi:include href="../07-contributions/01-people/joas/author.gen.xml"/>
         <revdescription>
           <simpara>Agents:</simpara>
           <itemizedlist>
             <listitem><simpara>Claude Code: Sonnet 5.5</simpara></listitem>
-            <listitem><simpara>Codex: GPT-6 Sol, GPT-6 Astra</simpara></listitem>
+            <listitem><simpara>Codex: GPT-6.2 Sol, GPT-6 Astra</simpara></listitem>
             <listitem><simpara>Grok Build: Grok 4.5</simpara></listitem>
           </itemizedlist>
           <simpara>Added:</simpara>
@@ -54,8 +53,7 @@
   </info>
   <epigraph xml:lang="lzh-Hant">
     <attribution>
-      <personname>老子</personname>
-      <citation>道德經</citation>
+      <citation><biblioref linkend="lao3-zi3-zhan4-guo2"/></citation>
     </attribution>
     <simpara>合抱之木，生於毫末；九層之臺，起於累土；千里之行，始於足下。</simpara>
   </epigraph>
@@ -64,10 +62,9 @@
     <title>Introduction</title>
     <epigraph xml:lang="ja">
       <attribution>
-        <personname>イエス</personname>
-        <citation>トマスによる福音書</citation>
+        <citation><biblioref linkend="tomasu-ni-yoru-fukuinsho-1994"/></citation>、語録18、150頁
       </attribution>
-      <simpara>あなたがたは一体、終わりを求めるために、はじめを見出したのか。なぜなら、はじめのあるところに、そこに終わりがあるであろうから。</simpara>
+      <simpara>イエスが言った、<quote>あなたがたは一体、終わりを求めるために、はじめを見出したのか。なぜなら、はじめのあるところに、そこに終わりがあるであろうから。</quote></simpara>
     </epigraph>
     <xi:include href="../shared/products/papillon-journey.xml"/>
     <xi:include href="../shared/products/chrysal-studio.xml"/>
@@ -77,8 +74,8 @@
     </simpara>
     <note role="playbooks">
       <title>Applied playbooks</title>
-      <bibliolist>
-        <xi:include href="../shared/bibliography/en/02-02-vision.xml"/>
+      <bibliolist role="expanded">
+        <bibliomixed><biblioref linkend="ββ-vision"/></bibliomixed>
       </bibliolist>
     </note>
   </section>
@@ -87,46 +84,62 @@
     <title>Purpose</title>
     <epigraph xml:lang="lzh-Hant">
       <attribution>
-        <personname>白居易</personname>
-        <citation>畫彌勒上生幀記</citation>
+        <citation><biblioref linkend="bai2-ju1-yi4-840"/></citation>
       </attribution>
       <simpara>不忘初心，而必果本願也。</simpara>
     </epigraph>
     <simpara>
-      <firstterm linkend="term-formal-methods">Formal methods</firstterm> and <firstterm linkend="term-model-based-engineering" baseform="Model-based engineering">model-based</firstterm> approaches to <firstterm linkend="term-software-development">software development</firstterm> gained industrial traction in the 1960s–1980s through close collaboration between academia and industries operating under extreme <firstterm linkend="term-safety">safety</firstterm> and <firstterm linkend="term-reliability">reliability</firstterm> demands — the earliest being defence, aerospace, and nuclear power.
-      Their use broadened during the 1990s–2000s to other life-critical (railways, automotive, medical devices) and high-stakes domains (hardware design, finance).
-      They are now gradually entering mainstream software engineering, finding applications in cloud computing, cybersecurity, and blockchain.
+      <firstterm linkend="term-formal-methods">Formal methods</firstterm>, whose theoretical foundations were consolidated in the 1960s–1970s <citation><biblioref linkend="floyd-1967"/><biblioref linkend="hoare-1969"/><biblioref linkend="dijkstra-1975"/></citation><footnote>
+        <simpara>
+          Floyd’s research was supported by the Advanced Research Projects Agency (ARPA) of the US Department of Defense under contract SD-146 <citation><biblioref linkend="floyd-1967"/></citation>.
+          Hoare’s work drew upon his industrial experience at Elliott Brothers <citation><biblioref linkend="hoare-2003"/></citation>, and Dijkstra developed his weakest-precondition calculus during his tenure as a research fellow at Burroughs Corporation <citation><biblioref linkend="dijkstra-1973"/></citation>.
+          These contributions illustrate the interplay between academic, government-sponsored, and industrial research in the emergence of formal methods.
+        </simpara>
+      </footnote>, gained industrial traction in subsequent decades, especially in domains subject to stringent <firstterm linkend="term-safety">safety</firstterm>, <firstterm linkend="term-security">security</firstterm>, and <firstterm linkend="term-reliability">reliability</firstterm> requirements.
+      From the late 1980s into the 2000s, their industrial applications encompassed defence, aerospace, nuclear power, railways, hardware design, finance, and other high-stakes domains <citation><biblioref linkend="woodcock-et-al-2009"/></citation>.
+      They are now gradually making their way into mainstream <firstterm linkend="term-software-engineering">software engineering</firstterm> workflows <citation><biblioref linkend="ohearn-2018"/></citation>, finding applications in cloud computing <citation><biblioref linkend="newcombe-et-al-2015"/></citation>, cybersecurity <citation><biblioref linkend="kulik-et-al-2022"/></citation>, and blockchain <citation><biblioref linkend="dill-et-al-2022"/></citation>.
     </simpara>
     <simpara>
       <productname>Papillon Journey</productname> seizes this momentum and tackles three persistent barriers to broader adoption:
     </simpara>
     <itemizedlist>
       <listitem>
-        <simpara>
-          <emphasis role="strong"><firstterm linkend="term-limited-exposure">Limited exposure</firstterm>.</emphasis>
-          The historical confinement of these approaches to high-assurance niches has reinforced the misconception that they are irrelevant to the daily concerns of most software professionals.
-          Demonstrating their power through large-scale, <firstterm linkend="term-open-source-software" baseform="Open-source software">open-source</firstterm> initiatives in web, mobile, and game development will help dispel this view.
-          That is why <productname>Papillon Journey</productname> will be <firstterm linkend="term-cross-platform-play" baseform="Cross-platform play">cross-platform</firstterm> — playable directly in a web browser or via native applications on smartphones, tablets, and PCs, including handheld gaming PCs.
-        </simpara>
+        <formalpara>
+          <title><firstterm linkend="term-limited-exposure">Limited exposure</firstterm></title>
+          <para>
+            The historical confinement of these approaches to high-assurance niches has reinforced the misconception that they are irrelevant to the daily concerns of most software professionals <citation><biblioref linkend="hall-1990"/><biblioref linkend="huang-et-al-2026"/></citation><footnote>
+              <simpara>
+                In <citation><biblioref linkend="huang-et-al-2026"/></citation>, the authors note that <glossterm linkend="term-formal-verification">formal verification</glossterm> has been studied for decades and that its relevance to mainstream system development remains disputed.
+              </simpara>
+            </footnote>.
+            Demonstrating their power through large-scale, <firstterm linkend="term-open-source-software" baseform="Open-source software">open-source</firstterm> initiatives in web, mobile, and game development will help dispel this view.
+            That is why <productname>Papillon Journey</productname> will be <firstterm linkend="term-cross-platform-play" baseform="Cross-platform play">cross-platform</firstterm> — playable directly in a web browser or via native applications on smartphones, tablets, and PCs, including handheld gaming PCs.
+          </para>
+        </formalpara>
       </listitem>
       <listitem>
-        <simpara>
-          <emphasis role="strong"><firstterm linkend="term-fragmented-tooling">Fragmented tooling</firstterm>.</emphasis>
-          Companies favour tools that integrate smoothly into existing workflows.
-          Those supporting formal methods — narrowly specialised and rarely <firstterm linkend="term-interoperability" baseform="Interoperability">interoperable</firstterm> — often fail to do so.
-          <productname>Chrysal Studio</productname>, the research subproject of <productname>Papillon Journey</productname>, will explore and prototype an <glossterm linkend="term-integrated-engineering-environment">integrated <emphasis>engineering</emphasis> environment</glossterm> to change that.
-          We will start building with the patchwork of disjointed tools available today and progressively transition to <productname>Chrysal Studio</productname> until it can fully sustain both itself and the game.
-        </simpara>
+        <formalpara>
+          <title><firstterm linkend="term-fragmented-tooling">Fragmented tooling</firstterm></title>
+          <para>
+            Businesses favour tools that integrate smoothly into existing workflows.
+            Those supporting formal methods tend to neglect <firstterm linkend="term-usability">usability</firstterm> and <firstterm linkend="term-interoperability">interoperability</firstterm>, without either of which adoption is hindered <citation><biblioref linkend="woodcock-et-al-2009"/></citation>.
+            <productname>Chrysal Studio</productname>, the research subproject of <productname>Papillon Journey</productname>, will develop an <glossterm linkend="term-integrated-engineering-environment">integrated <emphasis>engineering</emphasis> environment</glossterm> to avoid that fate.
+            We will start building with the patchwork of disjointed tools available today and progressively transition to <productname>Chrysal Studio</productname> until it can fully sustain both itself and the game.
+          </para>
+        </formalpara>
       </listitem>
       <listitem>
-        <simpara>
-          <emphasis role="strong"><firstterm linkend="term-inverted-pedagogy">Inverted pedagogy</firstterm>.</emphasis>
-          Children learn to add and multiply long before they ever hear of ring theory — and only if they choose to.
-          Yet <firstterm linkend="term-formal-modelling">formal modelling</firstterm> is typically taught the other way around: heavy on theory, light on practice, and illustrated with simplistic toy examples that bear little resemblance to the challenges encountered in industry.
-          Fusing the experience of a JRPG (for example, <productname>Final Fantasy</productname>) with that of a training platform (such as <productname>Coursera</productname>) without breaking immersion is no small feat.
-          One thing is certain, though: learners will spend most of their time practising.
-          The very nature of JRPGs will steer us away from the pitfall of inverted pedagogy.
-        </simpara>
+        <formalpara>
+          <title><firstterm linkend="term-inverted-pedagogy">Inverted pedagogy</firstterm></title>
+          <para>
+            Children learn to add and multiply long before they ever hear of ring theory — and only if they choose to.
+            Yet <firstterm linkend="term-formal-modelling">formal modelling</firstterm> is commonly taught the other way around: opening with abstract theory that leaves learners wondering what it is for <citation><biblioref linkend="cerone-et-al-2021"/><biblioref linkend="foster-2023"/></citation>.
+            When the time comes to relate it to the practice of <firstterm linkend="term-software-development">software development</firstterm>, the examples are often small enough to teach the modelling language but far removed from the challenges encountered in industry <citation><biblioref linkend="cerone-et-al-2021"/></citation>.
+            Fusing the experience of a JRPG (for example, <productname>Final Fantasy</productname>) with that of a training platform (such as <productname>Coursera</productname>) without breaking immersion is no small feat.
+            One thing is certain, though: learners will spend most of their time practising.
+            The very nature of JRPGs will steer us away from the pitfall of inverted pedagogy.
+          </para>
+        </formalpara>
       </listitem>
     </itemizedlist>
     <simpara>
@@ -143,15 +156,7 @@
     <title>Stakeholders and value propositions</title>
     <epigraph xml:lang="ja">
       <attribution>
-        <personname>
-          <surname>福澤</surname>
-          <givenname>諭吉</givenname>
-        </personname>
-        <personname>
-          <surname>小幡</surname>
-          <givenname>篤次郎</givenname>
-        </personname>
-        <citation>学問のすゝめ</citation>
+        <citation><biblioref linkend="fukuzawa-obata-1872"/></citation>
       </attribution>
       <simpara>天は人の上に人を造らず人の下に人を造らずといへり。</simpara>
     </epigraph>
@@ -160,7 +165,7 @@
       As their goals, challenges, and expectations shift, some facets are reshaped and others phased out.
       Even so, certain core needs persist, and these are what keep a project relevant over time.
       Below, we outline those that matter most to our <firstterm linkend="term-stakeholder">stakeholders</firstterm> and map them to value propositions.
-      For a deeper dive, see <citation>γ</citation>.
+      For a deeper dive, see <citation><biblioref linkend="γ"/></citation>.
     </simpara>
     <section>
       <title>Video game players</title>
@@ -170,7 +175,8 @@
         There is no such thing as training for the sake of it.
         The appeal of gaming, on the other hand, is precisely a break from that logic.
         Players expect games to provide a brief window in their day in which they can set aside all future concerns and fully enjoy the present moment.
-        <!-- Main pain --> An experience that fails to honour this misses the whole point.
+        <!-- Main pain -->
+        An <firstterm linkend="term-user-experience" baseform="User experience">experience</firstterm> that fails to honour this misses the whole point.
         <!--
           Value Proposition VPαʹ1: enjoyable gameplay.
           Purpose: inverted pedagogy.
@@ -228,8 +234,9 @@
               Value Proposition VPαʹ6: learning fundamentals through play.
               Purpose: limited exposure, inverted pedagogy.
               -->
-            The fundamentals will be woven into the gameplay, so learners build skills through playful practice of <firstterm linkend="term-product-management" baseform="Product management">product</firstterm> and <firstterm linkend="term-project-management">project management</firstterm>, <firstterm linkend="term-user-experience-design" baseform="User experience design">UX design</firstterm>, <firstterm linkend="term-technical-specification" baseform="Technical specification">specification</firstterm>, <glossterm linkend="term-software-development" baseform="Software development">development</glossterm>, <firstterm linkend="term-devops">devops</firstterm>, <firstterm linkend="term-verification">verification</firstterm>, and <firstterm linkend="term-validation">validation</firstterm>.
-            As they advance the story, their characters will level up in step with their own learning, and the climactic endgame will put their skills to the ultimate test.
+            The fundamentals will be woven into the gameplay, so learners build skills through playful practice of <firstterm linkend="term-product-management" baseform="Product management">product</firstterm> and <firstterm linkend="term-project-management">project management</firstterm>, <firstterm linkend="term-user-experience-design" baseform="User experience design">UX design</firstterm>, <firstterm linkend="term-technical-specification" baseform="Technical specification">specification</firstterm>, <glossterm linkend="term-software-development" baseform="Software development">development</glossterm>, <firstterm linkend="term-verification">verification</firstterm>, <firstterm linkend="term-devops">devops</firstterm>, and <firstterm linkend="term-validation">validation</firstterm>.
+            As they advance the story, their characters will level up in step with their own learning.
+            The climactic endgame will put their skills to the ultimate test.
           </simpara>
         </listitem>
         <listitem>
@@ -263,7 +270,7 @@
         To maintain a clear legal boundary, they will be indexed from third-party repositories rather than hosted on the project’s infrastructure.
         The process will filter out insecure or IP-infringing content, protecting the <productname>Papillon Journey</productname> trademark from association with harmful or unauthorised material.
         Any that slip through will be de-indexed when reported, and every mod update will undergo re-evaluation before being re-indexed.
-        Beyond risk mitigation, this collaborative effort will sharpen learners’ awareness of the <firstterm linkend="term-cross-cutting-concern">cross-cutting concerns</firstterm> of <firstterm linkend="term-security">security</firstterm>, <firstterm linkend="term-legal-compliance">legal compliance</firstterm>, and <firstterm linkend="term-quality-assurance">quality assurance</firstterm>.
+        Beyond risk mitigation, this collaborative effort will sharpen learners’ awareness of the <firstterm linkend="term-cross-cutting-concern">cross-cutting concerns</firstterm> of <glossterm linkend="term-security">security</glossterm>, <firstterm linkend="term-legal-compliance">legal compliance</firstterm>, and <firstterm linkend="term-quality-assurance">quality assurance</firstterm>.
       </simpara>
       <simpara>
         <!--
@@ -364,7 +371,7 @@
           Purpose: limited exposure.
         -->
         Meeting that condition is at the heart of <productname>Papillon Journey</productname>.
-        The project will develop a new formal modelling language through which its five stakeholder groups and twelve teams — <glossterm linkend="term-product-management" baseform="Product management">Product</glossterm>, <glossterm linkend="term-project-management" baseform="Project management">Project</glossterm>, <glossterm linkend="term-user-experience-design" baseform="User experience design">UX</glossterm>, <firstterm linkend="term-art-direction" baseform="Art direction">Art</firstterm>, <glossterm linkend="term-technical-specification" baseform="Technical specification">Specification</glossterm>, <glossterm linkend="term-software-development" baseform="Software development">Development</glossterm>, <glossterm linkend="term-devops">Devops</glossterm>, <glossterm linkend="term-verification">Verification</glossterm>, <glossterm linkend="term-validation">Validation</glossterm>, <glossterm linkend="term-quality-assurance" baseform="Quality assurance">Quality</glossterm>, <glossterm linkend="term-security">Security</glossterm>, and <glossterm linkend="term-legal-compliance" baseform="Legal compliance">Legal</glossterm> — will negotiate integrity together.
+        The project will develop a new formal modelling language through which its five stakeholder groups and twelve teams — <glossterm linkend="term-product-management" baseform="Product management">Product</glossterm>, <glossterm linkend="term-project-management" baseform="Project management">Project</glossterm>, <glossterm linkend="term-user-experience-design" baseform="User experience design">UX</glossterm>, <firstterm linkend="term-art-direction" baseform="Art direction">Art</firstterm>, <glossterm linkend="term-technical-specification" baseform="Technical specification">Specification</glossterm>, <glossterm linkend="term-software-development" baseform="Software development">Development</glossterm>, <glossterm linkend="term-verification">Verification</glossterm>, <glossterm linkend="term-devops">Devops</glossterm>, <glossterm linkend="term-validation">Validation</glossterm>, <glossterm linkend="term-quality-assurance" baseform="Quality assurance">Quality</glossterm>, <glossterm linkend="term-security">Security</glossterm>, and <glossterm linkend="term-legal-compliance" baseform="Legal compliance">Legal</glossterm> — will negotiate integrity together.
         Existing languages are not quite there yet.
         Even those with proven industrial success — e.g. Z, B, Rocq, or Lean — primarily support specification, development, and verification.
         Stakeholders, product managers, UX designers, artists, and devops engineers generally leave such languages to specialists; to them, they are no different from programming languages like, say, C++ or JavaScript.
@@ -377,7 +384,11 @@
         -->
         A language designed to include them will not only strengthen inter-team synergy but also let agents assist everyone coherently throughout the <firstterm linkend="term-product-lifecycle">product lifecycle</firstterm>.
         As teams express their models of the system in that language and reach agreement, they will be able to direct agents precisely and receive independently verifiable claims in return.
-        The language’s name, <productname>Aurore</productname><footnote><simpara>In French, <foreignphrase xml:lang="fr-FR">aurore</foreignphrase> is both the word for dawn and the name of a butterfly — the Orange-tip.</simpara></footnote>, will commemorate its birth at the dawn of the agentic era.
+        The language’s name, <productname>Aurore</productname><footnote>
+          <simpara>
+            In French, <foreignphrase xml:lang="fr-FR">aurore</foreignphrase> is both the word for dawn and the name of a butterfly — the Orange-tip.
+          </simpara>
+        </footnote>, will commemorate its birth at the dawn of the agentic era.
       </simpara>
       <simpara>
         <!--
@@ -426,7 +437,6 @@
         Even when companies make that investment, the results often remain <firstterm linkend="term-proprietary-software" baseform="Proprietary software">proprietary</firstterm> to safeguard a competitive advantage, rather than being open to collective scrutiny and libre reuse.
       </simpara>
       <simpara>
-        <!-- Core jobs -->
         Research is where those ideas can be explored over the long term.
         The universities, agencies, and other organisations funding it accept the uncertainty involved, but expect regular, evidence-backed accounts of where each idea leads.
         Findings undergo peer review before publication in scholarly journals, while magazines bring them to the attention of the wider public.
@@ -436,6 +446,7 @@
         Formal engineering has progressed through partnerships with high-stakes industries, whose legitimate confidentiality and security concerns have restricted public access to project documentation and artefacts.
         At first glance, that may seem at odds with researchers’ imperative to publish.
         But simplified examples have allowed researchers to illustrate the formal methods they pioneered without revealing the context that shaped them.
+        <!-- Core jobs -->
         Seen as a lifecycle, research produces artefacts — papers, textbooks, webinars, and the like — that researchers use to:
       </simpara>
       <itemizedlist>
@@ -457,7 +468,8 @@
       </itemizedlist>
       <simpara>
         Keeping the engineering context confidential does not prevent researchers from pursuing these aims, particularly the last two, which are vital to their careers.
-        <!-- Main pain --> It does, however, make it harder for outsiders to see how formal methods could apply to their own work.
+        <!-- Main pain -->
+        It does, however, make it harder for outsiders to see how formal methods could apply to their own work.
         That gap reinforces the impression that they belong to a specialist niche.
         <!--
           Value Proposition VPαʹ18: a use case to experiment with and demonstrate research in context.
@@ -478,7 +490,7 @@
       </simpara>
       <simpara>
         <!--
-          Value Proposition VPαʹ20: a project magazine issued with each release to showcase contributors’ work and research.
+          Value Proposition VPαʹ20: a digital project magazine issued with each release to showcase contributors’ work and research.
           Purpose: limited exposure.
         -->
         Each release of <productname>Papillon Journey</productname> will come with a magazine that folds in its release notes.
@@ -493,8 +505,7 @@
     <title>Lifecycle</title>
     <epigraph xml:lang="zh">
       <attribution>
-        <personname><!-- TODO --></personname>
-        <citation><!-- TODO --></citation>
+        <!-- TODO: <citation><biblioref/></citation> -->
       </attribution>
       <simpara><!-- TODO --></simpara>
     </epigraph>
@@ -504,37 +515,47 @@
     </simpara>
     <itemizedlist>
       <listitem>
-        <simpara>
-          <emphasis role="strong"><foreignphrase xml:lang="fr-FR">Éclosion</foreignphrase>.</emphasis>
-          The project hatches publicly: initial vision, first prototypes, public devlogs, reproducible development and test setup for contributors, and early community.
-        </simpara>
+        <formalpara>
+          <title><foreignphrase xml:lang="fr-FR">Éclosion</foreignphrase></title>
+          <para>
+            The project hatches publicly: initial vision, first prototypes, public devlogs, reproducible development and test setup for contributors, and early community.
+          </para>
+        </formalpara>
       </listitem>
       <listitem>
-        <simpara>
-          <emphasis role="strong"><foreignphrase xml:lang="fr-FR">Chenille</foreignphrase>.</emphasis>
-          The project grows by feeding on experiments: gameplay, story, tools, pipelines, and feedback.
-          It starts seeking financial community support and sowing the seeds for partnerships.
-          A polished vertical slice and a mature <productname>Chrysal Studio</productname> form the maturity gate at the end of this phase.
-        </simpara>
+        <formalpara>
+          <title><foreignphrase xml:lang="fr-FR">Chenille</foreignphrase></title>
+          <para>
+            The project grows by feeding on experiments: gameplay, story, tools, pipelines, and feedback.
+            It starts seeking financial community support and sowing the seeds for partnerships.
+            A polished vertical slice and a mature <productname>Chrysal Studio</productname> form the maturity gate at the end of this phase.
+          </para>
+        </formalpara>
       </listitem>
       <listitem>
-        <simpara>
-          <emphasis role="strong"><foreignphrase xml:lang="fr-FR">Métamorphose</foreignphrase>.</emphasis>
-          Full production begins: the project transforms from validated slice into the complete game, using <productname>Chrysal Studio</productname> only, while integrating and developing it as necessary.
-        </simpara>
+        <formalpara>
+          <title><foreignphrase xml:lang="fr-FR">Métamorphose</foreignphrase></title>
+          <para>
+            Full production begins: the project transforms from validated slice into the complete game, using <productname>Chrysal Studio</productname> only, while integrating and developing it as necessary.
+          </para>
+        </formalpara>
       </listitem>
       <listitem>
-        <simpara>
-          <emphasis role="strong"><foreignphrase xml:lang="fr-FR">Renaissance</foreignphrase>.</emphasis>
-          The game becomes ready for public operation through rented infrastructure, deployment rehearsal, launch testing, operational hardening, and the partnerships needed to sustain it — including studio-co-authored game design materials once the modding framework is mature enough to support them.
-        </simpara>
+        <formalpara>
+          <title><foreignphrase xml:lang="fr-FR">Renaissance</foreignphrase></title>
+          <para>
+            The game becomes ready for public operation through rented infrastructure, deployment rehearsal, launch testing, operational hardening, and the partnerships needed to sustain it — including studio-co-authored game design materials once the modding framework is mature enough to support them.
+          </para>
+        </formalpara>
       </listitem>
       <listitem>
-        <simpara>
-          <emphasis role="strong"><foreignphrase xml:lang="fr-FR">Envol</foreignphrase>.</emphasis>
-          The product enters live operation: promotion, community growth, maintenance, partnerships, expansions, and feedback loops.
-          This final phase continues through its eventual responsible retirement.
-        </simpara>
+        <formalpara>
+          <title><foreignphrase xml:lang="fr-FR">Envol</foreignphrase></title>
+          <para>
+            The product enters live operation: promotion, community growth, maintenance, partnerships, expansions, and feedback loops.
+            This final phase continues through its eventual responsible retirement.
+          </para>
+        </formalpara>
       </listitem>
     </itemizedlist>
   </section>
@@ -543,8 +564,7 @@
     <title>Key success indicators</title>
     <epigraph xml:lang="ja">
       <attribution>
-        <personname><!-- TODO --></personname>
-        <citation><!-- TODO --></citation>
+        <!-- TODO: <citation><biblioref/></citation> -->
       </attribution>
       <simpara><!-- TODO --></simpara>
     </epigraph>
@@ -836,7 +856,7 @@
           </row>
           <row>
             <entry>VPαʹ20</entry>
-            <entry>A project magazine issued with each release to showcase contributors’ work and research</entry>
+            <entry>A digital project magazine issued with each release to showcase contributors’ work and research</entry>
             <entry/>
             <entry>Limited exposure</entry>
             <entry/>
@@ -920,8 +940,7 @@
     <title>Getting involved</title>
     <epigraph xml:lang="zh">
       <attribution>
-        <personname><!-- TODO --></personname>
-        <citation><!-- TODO --></citation>
+        <!-- TODO: <citation><biblioref/></citation> -->
       </attribution>
       <simpara><!-- TODO --></simpara>
     </epigraph>
@@ -933,8 +952,7 @@
     <title>Feedback</title>
     <epigraph xml:lang="ja">
       <attribution>
-        <personname><!-- TODO --></personname>
-        <citation><!-- TODO --></citation>
+        <!-- TODO: <citation><biblioref/></citation> -->
       </attribution>
       <simpara><!-- TODO --></simpara>
     </epigraph>
@@ -942,6 +960,100 @@
       <!-- TODO -->
     </simpara>
   </section>
+  <appendix>
+    <title>Backstories</title>
+    <epigraph xml:lang="zh-Hant">
+      <attribution>
+        <!-- TODO: <citation><biblioref/></citation> -->
+      </attribution>
+      <simpara/>
+    </epigraph>
+    <simpara>
+      We are setting out on a journey that may span decades.
+      Nothing beats a good story to keep everyone motivated!
+      The backstories that follow show the difference the envisioned product could make for its stakeholders, reminding us why the work matters.
+    </simpara>
+    <section>
+      <title>VPαʹ1 — Enjoyable gameplay</title>
+      <simpara><!-- TODO --></simpara>
+    </section>
+    <section>
+      <title>VPαʹ2 — Cross-platform play</title>
+      <simpara><!-- TODO --></simpara>
+    </section>
+    <section>
+      <title>VPαʹ3 — Asynchronous cooperation</title>
+      <simpara><!-- TODO --></simpara>
+    </section>
+    <section>
+      <title>VPαʹ4 — Synchronous competition</title>
+      <simpara><!-- TODO --></simpara>
+    </section>
+    <section>
+      <title>VPαʹ5 — Franchise partnerships</title>
+      <simpara><!-- TODO --></simpara>
+    </section>
+    <section>
+      <title>VPαʹ6 — Learning fundamentals through play</title>
+      <simpara><!-- TODO --></simpara>
+    </section>
+    <section>
+      <title>VPαʹ7 — Hands-on mastery through the source code</title>
+      <simpara><!-- TODO --></simpara>
+    </section>
+    <section>
+      <title>VPαʹ8 — Peer learning through modding</title>
+      <simpara><!-- TODO --></simpara>
+    </section>
+    <section>
+      <title>VPαʹ9 — Navigating cross-cutting concerns through mod governance</title>
+      <simpara><!-- TODO --></simpara>
+    </section>
+    <section>
+      <title>VPαʹ10 — Partner-studio training for professional-quality game production</title>
+      <simpara><!-- TODO --></simpara>
+    </section>
+    <section>
+      <title>VPαʹ11 — A real-world formal engineering project built for teaching</title>
+      <simpara><!-- TODO --></simpara>
+    </section>
+    <section>
+      <title>VPαʹ12 — Sustaining learners’ engagement through play</title>
+      <simpara><!-- TODO --></simpara>
+    </section>
+    <section>
+      <title>VPαʹ13 — Partnerships for signature educational adventures</title>
+      <simpara><!-- TODO --></simpara>
+    </section>
+    <section>
+      <title>VPαʹ14 — A formal modelling language for everyone involved</title>
+      <simpara><!-- TODO --></simpara>
+    </section>
+    <section>
+      <title>VPαʹ15 — A formal modelling language for the agentic era</title>
+      <simpara><!-- TODO --></simpara>
+    </section>
+    <section>
+      <title>VPαʹ16 — A libre integrated engineering environment</title>
+      <simpara><!-- TODO --></simpara>
+    </section>
+    <section>
+      <title>VPαʹ17 — Real-world examples to help advocates make the case for formal engineering</title>
+      <simpara><!-- TODO --></simpara>
+    </section>
+    <section>
+      <title>VPαʹ18 — A use case to experiment with and demonstrate research in context</title>
+      <simpara><!-- TODO --></simpara>
+    </section>
+    <section>
+      <title>VPαʹ19 — A bridge between research and practice</title>
+      <simpara><!-- TODO --></simpara>
+    </section>
+    <section>
+      <title>VPαʹ20 — A digital project magazine issued with each release to showcase contributors’ work and research</title>
+      <simpara><!-- TODO --></simpara>
+    </section>
+  </appendix>
   <glossary>
     <title>Glossary</title>
     <xi:include href="../shared/glossary/engineering.xml"/>
@@ -950,15 +1062,33 @@
   <bibliography>
     <title>References</title>
     <bibliodiv>
-      <title><productname>Papillon Journey</productname></title>
+      <title>Project documents</title>
+      <xi:include href="../shared/bibliography/en/02-02-vision.xml"/>
       <xi:include href="../shared/bibliography/en/03.xml"/>
     </bibliodiv>
     <bibliodiv>
+      <title>Sources</title>
+      <xi:include href="../shared/bibliography/en/cerone-et-al-2021.xml"/>
+      <xi:include href="../shared/bibliography/en/dijkstra-1973.xml"/>
+      <xi:include href="../shared/bibliography/en/dijkstra-1975.xml"/>
+      <xi:include href="../shared/bibliography/en/dill-et-al-2022.xml"/>
+      <xi:include href="../shared/bibliography/en/floyd-1967.xml"/>
+      <xi:include href="../shared/bibliography/en/foster-2023.xml"/>
+      <xi:include href="../shared/bibliography/en/hall-1990.xml"/>
+      <xi:include href="../shared/bibliography/en/hoare-1969.xml"/>
+      <xi:include href="../shared/bibliography/en/hoare-2003.xml"/>
+      <xi:include href="../shared/bibliography/en/huang-et-al-2026.xml"/>
+      <xi:include href="../shared/bibliography/en/kulik-et-al-2022.xml"/>
+      <xi:include href="../shared/bibliography/en/newcombe-et-al-2015.xml"/>
+      <xi:include href="../shared/bibliography/en/ohearn-2018.xml"/>
+      <xi:include href="../shared/bibliography/en/woodcock-et-al-2009.xml"/>
+    </bibliodiv>
+    <bibliodiv>
       <title>Epigraphs</title>
-      <xi:include href="../shared/bibliography/zh/dao4-de2-jing1.xml"/>
-      <xi:include href="../shared/bibliography/zh/hua4-mi2-le4-shang4-sheng1-zhen1-ji4.xml"/>
-      <xi:include href="../shared/bibliography/ja/tomasu-ni-yoru-fukuinsho.xml"/>
-      <xi:include href="../shared/bibliography/ja/gakumon-no-susume.xml"/>
+      <xi:include href="../shared/bibliography/zh/lao3-zi3-zhan4-guo2.xml"/>
+      <xi:include href="../shared/bibliography/zh/bai2-ju1-yi4-840.xml"/>
+      <xi:include href="../shared/bibliography/ja/tomasu-ni-yoru-fukuinsho-1994.xml"/>
+      <xi:include href="../shared/bibliography/ja/fukuzawa-obata-1872.xml"/>
     </bibliodiv>
   </bibliography>
 </article>

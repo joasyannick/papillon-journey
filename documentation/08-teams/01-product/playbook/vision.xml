@@ -11,15 +11,13 @@
     xmlns:xi="http://www.w3.org/2001/XInclude">
   <info>
     <title>Defining a vision</title>
-    <pubdate></pubdate>
-    <date role="modified">2026-10-07</date>
     <authorgroup>
       <xi:include href="../../../07-contributions/01-people/joas/author.gen.xml"/>
     </authorgroup>
     <revhistory>
       <revision>
         <revnumber>Draft 0.1 — Product Story 1</revnumber>
-        <date role="pubdate"></date>
+        <date>2026-12-24</date>
         <xi:include href="../../../07-contributions/01-people/joas/author.gen.xml"/>
         <revdescription>
           <simpara>Agents:</simpara>
@@ -47,14 +45,14 @@
   </simpara>
   <note role="guidance">
     <title>Guiding references</title>
-    <bibliolist>
-      <bibliomixed role="expanded"><biblioref linkend="osterwalder-et-al-2014"/></bibliomixed>
+    <bibliolist role="expanded">
+      <bibliomixed><biblioref linkend="osterwalder-et-al-2014"/></bibliomixed>
     </bibliolist>
   </note>
   <note role="stories">
     <title>Model stories</title>
-    <bibliolist>
-      <bibliomixed role="expanded"><biblioref linkend="story-1-product-vision"/></bibliomixed>
+    <bibliolist role="expanded">
+      <bibliomixed><biblioref linkend="ςε1"/></bibliomixed>
     </bibliolist>
   </note>
   <section>

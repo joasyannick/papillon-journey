@@ -12,18 +12,20 @@
     xmlns:xlink="http://www.w3.org/1999/xlink">
   <abbrev>ISO 8601-1:2019</abbrev>
   <biblioid class="other" otherclass="standard">ISO 8601-1:2019</biblioid>
-  <title>Date and time</title>
-  <subtitle>Representations for information interchange — Part 1: Basic rules</subtitle>
-  <pubdate>2019-02</pubdate>
+  <title>Date and time — Representations for information interchange</title>
+  <subtitle>Part 1: Basic rules</subtitle>
+  <bibliomisc role="type">standard</bibliomisc>
+  <pubdate>2019</pubdate>
   <orgname>International Organization for Standardization</orgname>
-  <bibliomisc>
+  <date role="accessed">2026-12-26</date>
+  <bibliosource class="uri">
     <link xlink:href="https://www.iso.org/standard/70907.html">ISO standard catalogue</link>
-  </bibliomisc>
+  </bibliosource>
 </biblioentry>
 <!--
   # Changelog
 
-  ## Product Story 1 — 2026-10-07
+  ## Product Story 1 — 2026-12-26
 
   ### Authors
 

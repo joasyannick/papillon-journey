@@ -9,41 +9,40 @@
     xml:lang="en-US"
     xmlns="http://docbook.org/ns/docbook"
     version="5.1">
-  <abbrev>Osterwalder et al. 2014</abbrev>
+  <abbrev>Osterwalder et al.</abbrev>
   <biblioset relation="book">
     <biblioid class="isbn">978-1-118-96805-5</biblioid>
     <title>Value Proposition Design</title>
-    <subtitle>How to create products and services customers want</subtitle>
-    <pubdate>2014-10</pubdate>
+    <pubdate>2014</pubdate>
     <authorgroup>
       <author>
         <personname>
-          <givenname>Alexander</givenname>
           <surname>Osterwalder</surname>
+          <givenname>Alexander</givenname>
         </personname>
       </author>
       <author>
         <personname>
-          <givenname>Yves</givenname>
           <surname>Pigneur</surname>
+          <givenname>Yves</givenname>
         </personname>
       </author>
       <author>
         <personname>
-          <givenname>Greg</givenname>
           <surname>Bernarda</surname>
+          <givenname>Greg</givenname>
         </personname>
       </author>
       <author>
         <personname>
-          <givenname>Alan</givenname>
           <surname>Smith</surname>
+          <givenname>Alan</givenname>
         </personname>
       </author>
       <othercredit class="other" otherclass="designer">
         <personname>
-          <givenname>Trish</givenname>
           <surname>Papadakos</surname>
+          <givenname>Trish</givenname>
         </personname>
       </othercredit>
     </authorgroup>
@@ -56,7 +55,7 @@
       <holder>Patricia Papadakos</holder>
     </copyright>
   </biblioset>
-  <biblioset relation="set" role="series">
+  <biblioset relation="series">
     <title>Strategyzer Series</title>
     <publisher>
       <publishername>John Wiley &amp; Sons</publishername>
@@ -71,7 +70,7 @@
 <!--
   # Changelog
 
-  ## Product Story 1 — 2026-10-07
+  ## Product Story 1 — 2026-12-26
 
   ### Authors
 

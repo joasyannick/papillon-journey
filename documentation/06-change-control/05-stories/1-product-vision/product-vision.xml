@@ -7,7 +7,7 @@
 <story
     id="1"
     slug="product-vision"
-    backstory="fiction"
+    origin="fiction"
     xmlns="http://chrysalide-learning.coop/ns/narratives"
     xmlns:doc="http://docbook.org/ns/docbook"
     xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -18,9 +18,8 @@
   </relations>
   <doc:article xml:lang="en-GB" version="5.1">
     <doc:info>
-      <doc:biblioid class="pubsnumber">ϛε1</doc:biblioid>
+      <doc:biblioid class="pubsnumber">ςε1</doc:biblioid>
       <doc:title>Product vision</doc:title>
-      <doc:date role="modified">2026-10-07</doc:date>
       <doc:pubdate></doc:pubdate>
       <doc:releaseinfo>Éclosion 0.1.0</doc:releaseinfo>
       <doc:edition>0.1</doc:edition>
@@ -28,13 +27,13 @@
       <doc:revhistory>
         <doc:revision>
           <doc:revnumber>Draft 0.1 — Product Story 1</doc:revnumber>
-          <doc:date role="pubdate"></doc:date>
+          <doc:date>2026-12-26</doc:date>
           <xi:include href="../../../07-contributions/01-people/joas/author.gen.xml"/>
           <doc:revdescription>
             <doc:simpara>Agents:</doc:simpara>
             <doc:itemizedlist>
               <doc:listitem><doc:simpara>Claude Code: Sonnet 5.5</doc:simpara></doc:listitem>
-              <doc:listitem><doc:simpara>Codex: GPT-5.6 Sol</doc:simpara></doc:listitem>
+              <doc:listitem><doc:simpara>Codex: GPT-6 Sol</doc:simpara></doc:listitem>
             </doc:itemizedlist>
             <doc:simpara>Added:</doc:simpara>
             <doc:itemizedlist>
@@ -92,10 +91,17 @@
     </doc:section>
     <doc:section role="playbooks">
       <doc:title>Applied playbooks</doc:title>
-      <doc:bibliolist>
-        <xi:include href="../../../shared/bibliography/en/02-02-narratives.xml"/>
+      <doc:bibliolist role="expanded">
+        <doc:bibliomixed><doc:biblioref linkend="ββ-user-stories"/></doc:bibliomixed>
       </doc:bibliolist>
     </doc:section>
+    <doc:bibliography>
+      <doc:title>References</doc:title>
+      <doc:bibliodiv>
+        <doc:title>Project documents</doc:title>
+        <xi:include href="../../../shared/bibliography/en/user-stories.xml"/>
+      </doc:bibliodiv>
+    </doc:bibliography>
   </doc:article>
   <activities>
     <evaluation/>

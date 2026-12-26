@@ -10,24 +10,23 @@
     xmlns="http://docbook.org/ns/docbook"
     version="5.1"
     xmlns:xlink="http://www.w3.org/1999/xlink">
-  <abbrev>Lacan 2024</abbrev>
-  <biblioid class="uri">https://keepachangelog.com</biblioid>
+  <abbrev>Lacan</abbrev>
   <title>Keep a Changelog</title>
-  <subtitle>Don’t let your friends dump git logs into changelogs</subtitle>
-  <pubdate>2024-09-27</pubdate>
+  <bibliomisc role="type">webpage</bibliomisc>
+  <pubdate>2024</pubdate>
   <releaseinfo>1.1.2</releaseinfo>
   <date role="accessed">2026-07-16</date>
   <authorgroup>
     <author>
       <personname>
-        <givenname>Olivier</givenname>
         <surname>Lacan</surname>
+        <givenname>Olivier</givenname>
       </personname>
     </author>
     <othercredit class="other" otherclass="designer">
       <personname>
-        <givenname>Tyler</givenname>
         <surname>Fortune</surname>
+        <givenname>Tyler</givenname>
       </personname>
     </othercredit>
   </authorgroup>
@@ -38,7 +37,7 @@
 <!--
   # Changelog
 
-  ## Product Story 1 — 2026-10-07
+  ## Product Story 1 — 2026-12-26
 
   ### Authors
 

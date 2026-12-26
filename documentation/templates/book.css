@@ -5,9 +5,56 @@
 */
 
 /*
+  A heading's level says where its title sits in the book, so the look is set
+  by the kind of division, not by the level. The values are those xslTNG gives
+  h1, h2, h3, and h4.
+*/
+
+/* Names on the title page, set as xslTNG set them when they were headings */
+.byline {
+  margin: 2rem 0 0;
+  color: var(--on-header-color);
+  background-color: var(--header-color);
+  font-family: var(--title-family);
+  font-size: 1.7rem;
+  line-height: 1;
+  page-break-after: avoid;
+}
+
+/* Parts, chapters, and appendices */
+.book :is(.part, .chapter, .appendix, .partintro) > header > :is(h2, h3) {
+  margin-top: 4rem;
+  margin-bottom: 1.5rem;
+  font-size: 3.2rem;
+  font-weight: normal;
+  text-align: center;
+}
+
+/* Sections */
+.book .section > header > :is(h3, h4) {
+  margin-top: 2.1rem;
+  margin-bottom: 2rem;
+  font-size: 2.2rem;
+}
+
+/* Subsections */
+.book .section .section > header > :is(h4, h5) {
+  margin-top: 2rem;
+  margin-bottom: 0;
+  font-size: 1.7rem;
+}
+
+/* Subsubsections */
+.book .section .section .section > header > :is(h5, h6) {
+  margin-top: 2rem;
+  margin-bottom: 0;
+  font-size: 1.5rem;
+}
+
+/*
   # Changelog
 
-  ## Product Story 1 — 2026-10-07
+  ## Product Story 1 — 2026-12-26
 
   ### Authors
 
@@ -15,7 +62,7 @@
 
   ### Agents
 
-  - Claude Code: Sonnet 5.5
+  - Claude Code: Sonnet 5.6
   - Codex: GPT-5.6 Sol
 
   ### Added

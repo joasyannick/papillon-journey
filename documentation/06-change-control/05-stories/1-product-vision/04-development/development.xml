@@ -14,15 +14,14 @@
     xmlns:xi="http://www.w3.org/2001/XInclude">
   <iteration number="1">
     <time-estimate>P4D</time-estimate>
-    <target-end>2026-12-25</target-end>
-    <time-spent>P16DT3H30M</time-spent>
+    <target-end>2027-06-30</target-end>
+    <time-spent>P19DT2H</time-spent>
   </iteration>
   <doc:article xml:lang="en-GB" version="5.1">
     <doc:info>
-      <doc:biblioid class="pubsnumber">ϛε1δ</doc:biblioid>
+      <doc:biblioid class="pubsnumber">ςε1δ</doc:biblioid>
       <doc:title>Product vision</doc:title>
       <doc:subtitle>Development</doc:subtitle>
-      <doc:date role="modified">2026-10-07</doc:date>
       <doc:pubdate></doc:pubdate>
       <doc:releaseinfo>Éclosion 0.1.0</doc:releaseinfo>
       <doc:edition>0.1</doc:edition>
@@ -40,7 +39,7 @@
       <doc:revhistory>
         <doc:revision>
           <doc:revnumber>Draft 0.1 — Product Story 1</doc:revnumber>
-          <doc:date role="pubdate"></doc:date>
+          <doc:date>2026-12-26</doc:date>
           <xi:include href="../../../../07-contributions/01-people/joas/author.gen.xml"/>
           <doc:revdescription>
             <doc:simpara>Agents:</doc:simpara>
@@ -50,7 +49,7 @@
             </doc:itemizedlist>
             <doc:simpara>Added:</doc:simpara>
             <doc:itemizedlist>
-              <doc:listitem><doc:simpara>Scaffolded the development document.</doc:simpara></doc:listitem>
+              <doc:listitem><doc:simpara>Scaffolded development notes.</doc:simpara></doc:listitem>
             </doc:itemizedlist>
           </doc:revdescription>
         </doc:revision>

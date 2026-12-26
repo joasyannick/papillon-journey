@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Chrysalide Learning
+  SPDX-FileCopyrightText: 2026 Joas Yannick Kinouani
+  SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<biblioentry
+    xml:id="foster-2023"
+    xml:lang="en"
+    xmlns="http://docbook.org/ns/docbook"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    version="5.1">
+  <abbrev>Foster</abbrev>
+  <title>Teaching Formal Methods</title>
+  <subtitle>A Systematic Survey</subtitle>
+  <author>
+    <personname>
+      <surname>Foster</surname>
+      <givenname>Simon</givenname>
+    </personname>
+  </author>
+  <bibliomisc role="type">report</bibliomisc>
+  <org>
+    <orgname>University of York</orgname>
+    <orgdiv>Department of Computer Science</orgdiv>
+  </org>
+  <pubdate>2023</pubdate>
+  <date role="accessed">2026-12-26</date>
+  <bibliosource class="uri">
+    <link xlink:href="https://eprints.whiterose.ac.uk/id/eprint/207496/">White Rose Research Online</link>
+  </bibliosource>
+</biblioentry>
+<!--
+  # Changelog
+
+  ## Product Story 1 — 2026-12-26
+
+  ### Authors
+
+  - Joas Yannick Kinouani
+
+  ### Agents
+
+  - Claude Code: Sonnet 5.5
+
+  ### Added
+
+  - Made _Teaching Formal Methods_ citable.
+-->

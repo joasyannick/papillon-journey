@@ -10,19 +10,20 @@
     xmlns="http://docbook.org/ns/docbook"
     version="5.1"
     xmlns:xlink="http://www.w3.org/1999/xlink">
-  <abbrev>OASIS 2016</abbrev>
+  <abbrev>OASIS</abbrev>
   <title>DocBook Version 5.1</title>
-  <pubdate>2016-11-22</pubdate>
+  <bibliomisc role="type">standard</bibliomisc>
+  <pubdate>2016</pubdate>
   <orgname>OASIS</orgname>
-  <biblioid class="uri">https://docs.oasis-open.org/docbook/docbook/v5.1/docbook-v5.1.html</biblioid>
-  <bibliomisc>
+  <date role="accessed">2026-12-26</date>
+  <bibliosource class="uri">
     <link xlink:href="https://docs.oasis-open.org/docbook/docbook/v5.1/docbook-v5.1.html">OASIS Standard</link>
-  </bibliomisc>
+  </bibliosource>
 </biblioentry>
 <!--
   # Changelog
 
-  ## Product Story 1 — 2026-10-07
+  ## Product Story 1 — 2026-12-26
 
   ### Authors
 

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Chrysalide Learning
+  SPDX-FileCopyrightText: 2026 Joas Yannick Kinouani
+  SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<biblioentry
+    xml:id="woodcock-et-al-2009"
+    xml:lang="en"
+    xmlns="http://docbook.org/ns/docbook"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    version="5.1">
+  <abbrev>Woodcock et al.</abbrev>
+  <biblioset relation="article">
+    <title>Formal Methods</title>
+    <subtitle>Practice and Experience</subtitle>
+    <authorgroup>
+      <author>
+        <personname>
+          <surname>Woodcock</surname>
+          <givenname>Jim</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Larsen</surname>
+          <givenname>Peter Gorm</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Bicarregui</surname>
+          <givenname>Juan</givenname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Fitzgerald</surname>
+          <givenname>John</givenname>
+        </personname>
+      </author>
+    </authorgroup>
+    <pagenums>1–36</pagenums>
+    <bibliomisc>Article 19</bibliomisc>
+  </biblioset>
+  <biblioset relation="journal">
+    <title>ACM Computing Surveys</title>
+    <volumenum>41</volumenum>
+    <issuenum>4</issuenum>
+    <pubdate>2009</pubdate>
+  </biblioset>
+  <biblioid class="doi" xlink:href="https://doi.org/10.1145/1592434.1592436">10.1145/1592434.1592436</biblioid>
+</biblioentry>
+<!--
+  # Changelog
+
+  ## Product Story 1 — 2026-12-26
+
+  ### Authors
+
+  - Joas Yannick Kinouani
+
+  ### Agents
+
+  - Claude Code: Sonnet 5.5
+  - Codex: GPT-6.2 Sol
+
+  ### Added
+
+  - Made _Formal Methods_ citable.
+-->

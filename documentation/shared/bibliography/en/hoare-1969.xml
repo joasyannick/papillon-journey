@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Chrysalide Learning
+  SPDX-FileCopyrightText: 2026 Joas Yannick Kinouani
+  SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<biblioentry
+    xml:id="hoare-1969"
+    xml:lang="en"
+    xmlns="http://docbook.org/ns/docbook"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    version="5.1">
+  <abbrev>Hoare</abbrev>
+  <biblioset relation="article">
+    <title>An Axiomatic Basis for Computer Programming</title>
+    <author>
+      <personname>
+        <surname>Hoare</surname>
+        <givenname>C. A. R.</givenname>
+      </personname>
+    </author>
+    <pagenums>576–580, 583</pagenums>
+  </biblioset>
+  <biblioset relation="journal">
+    <title>Communications of the ACM</title>
+    <volumenum>12</volumenum>
+    <issuenum>10</issuenum>
+    <pubdate>1969</pubdate>
+  </biblioset>
+  <biblioid class="doi" xlink:href="https://doi.org/10.1145/363235.363259">10.1145/363235.363259</biblioid>
+</biblioentry>
+<!--
+  # Changelog
+
+  ## Product Story 1 — 2026-12-26
+
+  ### Authors
+
+  - Joas Yannick Kinouani
+
+  ### Agents
+
+  - Claude Code: Sonnet 5.5
+  - Codex: GPT-6.2 Sol
+
+  ### Added
+
+  - Made _An Axiomatic Basis for Computer Programming_ citable.
+-->

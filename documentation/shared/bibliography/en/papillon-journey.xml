@@ -5,8 +5,7 @@
   SPDX-License-Identifier: GPL-3.0-or-later
 -->
 <biblioset
-    relation="set"
-    role="documentation"
+    relation="project"
     xmlns="http://docbook.org/ns/docbook"
     xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Papillon Journey</title>
@@ -15,7 +14,7 @@
 <!--
   # Changelog
 
-  ## Product Story 1 — 2026-10-07
+  ## Product Story 1 — 2026-12-26
 
   ### Authors
 

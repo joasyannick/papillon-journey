@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Chrysalide Learning
+  SPDX-FileCopyrightText: 2026 Joas Yannick Kinouani
+  SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<!--
+  The terms of a bibliography entry, for each language that the stylesheet
+  renders. The language of the source decides the terms, so a Japanese entry
+  in an English document says 訳 and not "translated by". The stylesheet reads
+  this file, and so do the Schematron rules, which accept an entry only in a
+  language that has a row here.
+
+  A language row has these parts:
+
+  - tag     The languages it covers, separated by spaces. A tag covers its
+            own language and the variants of a region, so en covers en-GB and
+            en-US, and zh-Hant covers zh-Hant-TW, but it covers no other
+            extension of the tag: en does not cover en-Latn.
+            The longest tag that fits an entry wins. Chinese has a row for
+            each script, because the script changes some of the terms: the
+            tags zh-Hans and lzh-Hans share one, and zh-Hant and lzh-Hant
+            share the other. A bare zh or lzh has none, so an entry must
+            say its script.
+  - style   western, for the author-date style of the Chicago Manual of
+            Style, or cjk, for the style of GB/T 7714 that Chinese and
+            Japanese entries use.
+
+  A term holds the words of the language, and a % marks where a value goes:
+  a name, a number, or a date. The terms of a style are the ones that its
+  renderer asks for, listed below, and nothing else. A row translates all the
+  terms of its style, so that any entry in its language can be rendered. To
+  add a language, copy the row of a language with the same style and
+  translate its terms.
+
+  The kinds of works are listed after the rows. They are the values that
+  the relation of a set of an entry, and the type of an entry without sets,
+  may take, and the Schematron rules accept no other. A kind of document
+  has the letter that the cjk style puts after its title. An article or a
+  chapter is a part, which takes the letter of what contains it, and a series
+  or the project set is a group, which is not cited as a work, so a part
+  and a group have no letter. A kind is added when an entry needs it.
+
+  The three lists sort the sets of an entry. A group says where the work is
+  published or filed, and the other sets are the chain: the work that the
+  entry cites and, when that work is a part, the set that contains it. A kind
+  whose container attribute is yes may contain a part, and the Schematron
+  rules accept no other.
+
+  In the western style
+    etal        shortens a list of names, after a comma
+    unknown     stands in the label for the year of an undated work
+    and         joins the last two names
+    editor      follows the one editor of a work, and editors follows several
+    in          opens the container of a chapter
+    edited-by   introduces the editors of that container
+    translator  introduces the translators of a work
+    version     precedes the version of a document
+    accessed    the date of consultation, in the ISO form of the entry
+    edition     an edition written as a whole number
+
+  In the cjk style
+    etal        shortens a list of names
+    unknown     stands in the label for the year of an undated work
+    editor      follows the editors of a work
+    translator  follows the translators of a work
+    edition     an edition written as a whole number
+    accessed    the date of consultation, in the ISO form of the entry,
+                with its brackets
+    title       marks the title of a book, or of what holds a part, in the
+                attribution of an epigraph
+    part-title  marks the title of a part in the same place
+-->
+<terms xmlns="urn:papillon-journey:terms">
+  <language tag="en" style="western">
+    <term name="etal">et al.</term>
+    <term name="unknown">n.d.</term>
+    <term name="and">and</term>
+    <term name="editor">, ed.</term>
+    <term name="editors">, eds.</term>
+    <term name="in">In</term>
+    <term name="edited-by">edited by</term>
+    <term name="translator">Translated by %</term>
+    <term name="version">Version %</term>
+    <term name="accessed">Accessed %</term>
+    <term name="edition">Edition %</term>
+  </language>
+
+  <language tag="ja" style="cjk">
+    <term name="etal">他</term>
+    <term name="unknown">不詳</term>
+    <term name="editor">編</term>
+    <term name="translator">%訳</term>
+    <term name="edition">第%版</term>
+    <term name="accessed">[参照 %]</term>
+    <term name="title">『%』</term>
+    <term name="part-title">「%」</term>
+  </language>
+
+  <language tag="zh-Hant lzh-Hant" style="cjk">
+    <term name="etal">等</term>
+    <term name="unknown">不詳</term>
+    <term name="editor">, 編</term>
+    <term name="translator">%, 譯</term>
+    <term name="edition">第%版</term>
+    <term name="accessed">[引用日期 %]</term>
+    <term name="title">《%》</term>
+    <term name="part-title">〈%〉</term>
+  </language>
+
+  <language tag="zh-Hans lzh-Hans" style="cjk">
+    <term name="etal">等</term>
+    <term name="unknown">不详</term>
+    <term name="editor">, 编</term>
+    <term name="translator">%, 译</term>
+    <term name="edition">第%版</term>
+    <term name="accessed">[引用日期 %]</term>
+    <term name="title">《%》</term>
+    <term name="part-title">〈%〉</term>
+  </language>
+
+  <kinds>
+    <kind name="book" letter="M" container="yes"/>
+    <kind name="journal" letter="J" container="yes"/>
+    <kind name="proceedings" letter="C" container="yes"/>
+    <kind name="standard" letter="S"/>
+    <kind name="report" letter="R"/>
+    <kind name="webpage" letter="EB"/>
+    <kind name="other" letter="Z"/>
+    <part name="article"/>
+    <part name="chapter"/>
+    <group name="series"/>
+    <group name="project"/>
+  </kinds>
+</terms>
+<!--
+  # Changelog
+
+  ## Product Story 1 — 2026-12-26
+
+  ### Authors
+
+  - Joas Yannick Kinouani
+
+  ### Agents
+
+  - Claude Code: Sonnet 5.5
+
+  ### Added
+
+  - Listed the style and the terms of the languages of bibliography entries.
+-->
